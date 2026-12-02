@@ -35,7 +35,7 @@ if (!record.check) {
 }
 
 let failed = false
-const report = async (label: string, dek: Uint8Array | null) => {
+const report = async (label: string, dek: Uint8Array<ArrayBuffer> | null) => {
   const ok = !!dek && (await dekOpensCheck(dek, record.check!))
   console.log(`${ok ? 'OPENS ' : 'FAILS '} ${label}`)
   if (!ok) failed = true
