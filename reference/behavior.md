@@ -58,6 +58,14 @@ Signing in can be optional. A local-first app works signed out and signing in on
 
 The rules under the next heading for 401s, account switches and server-derived users apply here too: `makeApi(login)` is the 401 funnel, `login.onChange` resets per-user stores, and the Worker takes the user from the verified token, never from the request body.
 
+### Encrypting what the app stores
+
+Kit: `vault/`. When an app keeps things about a person that they'd mind leaking (notes, messages, memory, uploads), seal them at rest. finereli login hands the app's server a key per person and per app (at sign-in, or from the person's token over the `KeyApi` binding); the app wraps a random data key under it and seals values with AES-256-GCM. Every data key is also wrapped to one offline recovery key, the same for every app, written down by hand, so losing the login service's master secret loses nothing.
+
+The promise is **encrypted at rest, not end-to-end**: a leaked database or a look inside Cloudflare shows nothing, but whoever runs the login service could derive keys, and the server reads data while it works. Say exactly that on the app's privacy page.
+
+The crypto is the easy part. Each app needs a short design note first: what's private and what stays plain (ids, timestamps, public material), which SQL stops working on sealed columns (sorting, `LIKE`, search, lengths), how shared rows get a copy per person, the one-time migration in place, what happens to requests without a key, which admin tools stop working, and how the owner takes a full backup out. `kit/vault/README.md` has the checklist; Pyramid is the reference app.
+
 ### Own Google client (apps that need more than identity)
 
 Use this only when finereli login doesn't fit: the app needs Google scopes beyond sign-in (Drive, Calendar, Gmail), it belongs to someone else (a client's app), or it must show its own brand on Google's screen. Existing apps on it (Yael's app/admin, Ajde) can move to finereli login without losing users, because `sub` is the same Google account id under any client.

@@ -29,6 +29,7 @@ Pair with `api/`: `makeApi(login)` gives the bearer header and the 401 funnel. N
 - `signOut()` forgets the token here and makes the next sign-in show Google's account chooser. It does not sign the browser out of other apps.
 - `user.sub` is the Google account id. It is the same id any Google client sees, so an app moving here from its own client (kit `auth/`) keeps its users. Key app data on it, never on email.
 - The app has no keys. The only secrets are the service's (Google client secret, signing key).
+- To encrypt what the app stores, its server can also get a per-person data key from the service: see `vault/`.
 
 ## Seams
 

@@ -28,7 +28,7 @@ Read `reference/` files on demand, not all at once. Each is self-contained.
 |---|---|
 | Any new app, or the app shell (index.html, layout, drawer, safe areas, scroll, RTL) | `reference/shell.md` |
 | Colors, typography, components, animation, icons, prose | `reference/visual.md` |
-| Boot sequence, sign-in, sync for local-first apps, settings, keyboard, navigation, install prompts, dates, timing constants, autosave | `reference/behavior.md` |
+| Boot sequence, sign-in, encryption at rest, sync for local-first apps, settings, keyboard, navigation, install prompts, dates, timing constants, autosave | `reference/behavior.md` |
 | Service worker, caching, versions, the update/reload flow | `reference/updates.md` |
 | A chat or realtime app (WebSocket, reconnection, send path, streaming) | `reference/chat.md` |
 | Audio or video playback | `reference/media.md` |
@@ -45,6 +45,7 @@ Read `reference/` files on demand, not all at once. Each is self-contained.
 |---|---|---|
 | `updates` | SW registration + update flow, reload icon, `reset.html`, vite build helper (`__BUILD__`, workbox options) | Yael's app/admin, after the stuck-phone saga |
 | `login` | **Default sign-in.** Client for login.finereli.com (popup, code exchange, sliding 90-day app-scoped tokens), Worker-side `verifyLogin`, account store example. No Google project, client or secret per app | 100 Shots, Oct 2026 |
+| `vault` | Encryption at rest: a per-person data key wrapped under the person's key from login.finereli.com, AES-GCM sealing with column labels and equality lookups, one offline hand-copyable recovery key for every app, link tokens, an offline key checker, and the checklist for sealing an app | Pyramid, Dec 2026 |
 | `auth` | Own Google client: sign-in + 90-day D1 sessions, token verification, `/api/auth`, middleware, schema, Login, double-locked dev bypass. Only when the app needs more than identity or isn't Eli's (see behavior.md → Auth) | Yael's app/admin, after the journal leak + preview review |
 | `pin-auth` | PIN keypad login for single-user apps: keypad + desktop keyboard entry, PIN-as-credential store, Pages-secret middleware, `/api/auth/check` | Accountant |
 | `mcp` | MCP server for the user's own agents: OAuth 2.1 approved with Google, JSON-RPC endpoint, Agents settings panel, local flow test (see the `mcp-server` skill) | Accountant, Yara Reads |

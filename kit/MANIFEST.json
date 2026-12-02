@@ -934,6 +934,40 @@
         "1": "initial kit extraction (yaelfiner shared/, angel, glopus)"
       },
       "version": 1
+    },
+    "vault": {
+      "current_files": [
+        "functions/login-key.ts",
+        "functions/recovery.ts",
+        "functions/vault.ts",
+        "scripts/check-keys.ts",
+        "scripts/recovery-key.ts",
+        "test/vault.test.ts"
+      ],
+      "files": {
+        "functions/login-key.ts": {
+          "1": "179a6a0fc2af3d6915434179d2628a53ef551b78a91f3116d4763a647e8b4e58"
+        },
+        "functions/recovery.ts": {
+          "1": "d5da7f7cc4fc5f943deca8ca715603f60273d2a98201389858d04436f60ea6fb"
+        },
+        "functions/vault.ts": {
+          "1": "2b693033fdcc53f653954aaccf04dac708001388b68d5d7d37e0ec48e66dbc61"
+        },
+        "scripts/check-keys.ts": {
+          "1": "13b6d02747ffcf2f8c9acef03bb5989b496b34e3124a52839293392627ab38a6"
+        },
+        "scripts/recovery-key.ts": {
+          "1": "bfbe3998cf2c71833a8579465cfb45186acb841336297d116abc7404133a2295"
+        },
+        "test/vault.test.ts": {
+          "1": "e75a719db80722558dbe0cfa0e353d208895e3e4a16f8d83cfbdc94c7a6ea229"
+        }
+      },
+      "notes": {
+        "1": "New item: encryption at rest with keys from login.finereli.com, an offline hand-copyable recovery key (X25519), lookups, link tokens, offline key checker, and the checklist for sealing an app (from Pyramid)"
+      },
+      "version": 1
     }
   }
 }
