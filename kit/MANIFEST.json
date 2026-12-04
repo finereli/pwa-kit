@@ -267,7 +267,8 @@
           "3": "3edca23e9f52f60665fbcc9171b1b835b1d9a82aa103663ddb6cf3d6c5893e82",
           "4": "3be68dcf35352abd48343c53cc8f30304d5724e89074b6898a29290f375e7c3d",
           "5": "0665f3266461d77b951033c49c562ae44da45387e7fcec518be9db9c9393eace",
-          "6": "4bccb642016f75f52634cfc02bd94471a5639d2b28a1d0f8cc5e92bf30d64ff7"
+          "6": "4bccb642016f75f52634cfc02bd94471a5639d2b28a1d0f8cc5e92bf30d64ff7",
+          "7": "4bccb642016f75f52634cfc02bd94471a5639d2b28a1d0f8cc5e92bf30d64ff7"
         },
         "functions/page.ts": {
           "1": "9343f40eb3922f30bce3876e20924a611de6a83c62acd35848b72e65b73e4cb1",
@@ -275,7 +276,8 @@
           "3": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "4": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "5": "7ac5087930ddcb9326499ed33062c47ccd0b595ce2362b997fdc464ab7b662b0",
-          "6": "d8bb36e0841f5e7bd9503aa94b6d4b0ee5d2eaffe12c5eebd429bb1507a6dada"
+          "6": "d8bb36e0841f5e7bd9503aa94b6d4b0ee5d2eaffe12c5eebd429bb1507a6dada",
+          "7": "21891fd5968764dfbb8ade305e8d14000a02b3d373ef7a57b62cde6c518b3c46"
         }
       },
       "notes": {
@@ -284,9 +286,10 @@
         "3": "Pyramid's headline: for personal AI agents",
         "4": "Pyramid's subhead wording",
         "5": "v5: action button, notice and head options; Grok mark; WhatsApp MCP's own headline and subhead in FLEET",
-        "6": "v6: a second button beside the action (GitHub gets its logo); the chat's input grows as the question is typed; WhatsApp MCP's new subhead"
+        "6": "v6: a second button beside the action (GitHub gets its logo); the chat's input grows as the question is typed; WhatsApp MCP's new subhead",
+        "7": "v7: the GitHub button is as tall as the one beside it"
       },
-      "version": 6
+      "version": 7
     },
     "login": {
       "current_files": [

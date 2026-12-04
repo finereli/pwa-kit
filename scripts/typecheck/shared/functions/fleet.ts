@@ -1,4 +1,4 @@
-// pwa-kit: landing/functions/fleet.ts v6
+// pwa-kit: landing/functions/fleet.ts v7
 /**
  * fleet.ts - the Fleet's products, as each one's own landing page states them, for the
  * "one more thing" cards on the others. One list, so changing a product's headline here and
