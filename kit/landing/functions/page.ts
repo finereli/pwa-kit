@@ -1,4 +1,4 @@
-// pwa-kit: landing/functions/page.ts v11
+// pwa-kit: landing/functions/page.ts v12
 /**
  * page.ts - the landing page shared by the Fleet (Pyramid, WhatsApp MCP, Mesh, Slow Reader...).
  *
@@ -158,7 +158,7 @@ h3 { font: 700 1.15rem/1.3 ${F}; margin: 0 0 6px; }
 .tab { display: inline-flex; align-items: center; gap: 5px; font: 700 14px/1 ${F}; padding: 8px 10px; border-radius: 999px; border: 1px solid transparent; background: none; color: var(--muted); cursor: pointer; }
 .tab[aria-selected="true"] { background: var(--band); border-color: var(--rule); color: var(--ink); }
 .tab .mark:not(.claude) { color: var(--ink); }
-@media (max-width: 480px) { .install .tabs { flex-wrap: nowrap; gap: 0; overflow-x: auto; scrollbar-width: none; } .install .tabs::-webkit-scrollbar { display: none; } .copyrow code { font-size: 12px; } .install .tab { padding: 8px 6px; font-size: 13px; gap: 4px; white-space: nowrap; } .install .tab .mark { width: 13px; height: 13px; } }
+@media (max-width: 480px) { .install .tabs { flex-wrap: nowrap; gap: 0; overflow-x: auto; scrollbar-width: none; } .install .tabs::-webkit-scrollbar { display: none; } .install .copyrow code { font-size: 11.5px; padding: 10px 9px; } .install .tab { padding: 8px 6px; font-size: 13px; gap: 4px; white-space: nowrap; } .install .tab .mark { width: 13px; height: 13px; } }
 .panel p { font-size: 15px; line-height: 1.45; color: var(--muted); margin: 0 0 10px; max-width: none; }
 .copyrow { display: flex; gap: 8px; align-items: stretch; }
 .copyrow code { flex: 1; display: block; padding: 10px 11px; border-radius: 10px; font-size: 12.5px; white-space: normal; overflow-wrap: anywhere; }
