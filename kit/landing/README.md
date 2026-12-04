@@ -9,7 +9,7 @@ The words come from the `copywriting` skill, and what the products share (struct
 
 | Kit file | Goes to | What |
 |---|---|---|
-| `functions/page.ts` | next to the app's server code | `renderLanding(content)` returns the page's HTML; `landingResponse(html)` wraps it for GET / |
+| `functions/page.ts` | next to the app's server code | `renderLanding(content)` returns the page's HTML, `renderArticle(article)` an article in the same look; `landingResponse(html)` wraps either for GET |
 | `functions/fleet.ts` | beside it | `FLEET`, every product's headline and subhead as its own page states them (for the "one more thing" cards), and the Claude and OpenAI marks |
 
 Plain TypeScript, no dependencies, no build step: a Worker renders the page once at startup and serves the string.
@@ -19,9 +19,13 @@ Plain TypeScript, no dependencies, no build step: a Worker renders the page once
 Write the app's `landing.ts` as a `LandingContent` object and serve `renderLanding(CONTENT)`. Pyramid's `src/landing.ts` is the reference. What the app supplies:
 
 - `name`, `icon` (an inline SVG, sized by the page) and `theme` (the accent, light and dark, and the tinted band behind the hero).
-- The first screen: `headline`, `subhead`, `install` (the first step as tabs; Claude, Claude Code and ChatGPT tabs get their logos by name) and `picture`: either `{ kind: 'claude', q, a, connector }`, a chat in Claude played once with the app as a connector chip, or `{ kind: 'html', html }` for the app's own picture (a phone with the app on it).
+- The first screen: `headline`, `subhead` (a string, or paragraphs for a short second line), `install` (the first step as tabs; Claude, Claude Code and ChatGPT tabs get their logos by name) and `picture`: either `{ kind: 'claude', q, a, connector }`, a chat in Claude played once with the app as a connector chip, or `{ kind: 'html', html }` for the app's own picture (a phone with the app on it).
 - The persuasion: `before`, `after`, `bridge` (steps can carry extra trusted HTML), `worth` (the rest of the benefits and open objections), `closing`.
+- `explain` (optional): an idea the reader needs to see why this product is different, after the steps, with an optional link to read more (Pyramid: memory versus a database, linking its article).
 - `more`: the other Fleet products to show, by name, each with why it goes with this one.
+- `nav` (optional): top bar links before `topLink`, such as an article.
+
+`renderArticle(article)` puts a longer piece in the same look (top bar, type, accent, one readable column, an optional close back to the start). The body is trusted HTML. Serve it with `landingResponse(html)` on its own path.
 
 ## Changing it
 
