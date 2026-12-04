@@ -28,6 +28,16 @@ Write the app's `landing.ts` as a `LandingContent` object and serve `renderLandi
 
 `renderArticle(article)` puts a longer piece in the same look (top bar, type, accent, one readable column, an optional close back to the start). The body is trusted HTML. Serve it with `landingResponse(html)` on its own path.
 
+## The chat in the picture
+
+The chat is a short film of the product working, and it should feel like watching someone use the real app:
+
+- Write the scene as one realistic exchange: a question a real person would type, and an answer that shows what only this product makes possible. Keep the answer to a few sentences, so it fits the window on a phone.
+- Play it once, when it's on screen, and stop on the finished conversation. With reduced motion, show the finished conversation at once.
+- Type the question at a human pace, into an input that grows with it, so the whole question stays readable.
+- Keep the newest line in view: when the answer runs past the bottom of the window, scroll up with it, the way the app would.
+- Show the product as a connector in the assistant's own look (Claude's colours, serif replies, its mark), never as a chatbot of its own.
+
 ## Changing it
 
 - A product's headline or subhead changed on its own page: update `fleet.ts`, bump the item, copy it into the other apps.
