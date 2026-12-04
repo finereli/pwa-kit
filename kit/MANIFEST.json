@@ -255,6 +255,24 @@
       },
       "version": 4
     },
+    "landing": {
+      "current_files": [
+        "functions/fleet.ts",
+        "functions/page.ts"
+      ],
+      "files": {
+        "functions/fleet.ts": {
+          "1": "702263b295a2618de8076d1b5d3edff9fa0ecc6e5e8af4ef80edc475c6b6dfdc"
+        },
+        "functions/page.ts": {
+          "1": "9343f40eb3922f30bce3876e20924a611de6a83c62acd35848b72e65b73e4cb1"
+        }
+      },
+      "notes": {
+        "1": "initial: the Fleet's shared landing page (first screen, before/after/bridge, worth knowing, closing, one more thing), a chat in Claude as the picture, the Fleet registry, from Pyramid"
+      },
+      "version": 1
+    },
     "login": {
       "current_files": [
         "functions/verify-login.ts",
