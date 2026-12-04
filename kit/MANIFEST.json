@@ -266,14 +266,22 @@
           "2": "a2e4789ce590454f59089a608a39dc44f52e1acbd1cc3bf88d4dac542a2a1a93",
           "3": "3edca23e9f52f60665fbcc9171b1b835b1d9a82aa103663ddb6cf3d6c5893e82",
           "4": "3be68dcf35352abd48343c53cc8f30304d5724e89074b6898a29290f375e7c3d",
-          "5": "1f40dac90a58ec714090598eb728b1c673c9589e115b69a2baa2c74cd2fef661"
+          "5": "0665f3266461d77b951033c49c562ae44da45387e7fcec518be9db9c9393eace",
+          "6": "4bccb642016f75f52634cfc02bd94471a5639d2b28a1d0f8cc5e92bf30d64ff7",
+          "7": "4bccb642016f75f52634cfc02bd94471a5639d2b28a1d0f8cc5e92bf30d64ff7",
+          "8": "143a41685c23ecfc430dfe4aebd4d86d45a8e2392aaddf1aab615b5fa07b396d",
+          "9": "cbf7dfbe70c21d1b9d7e44ba4cf10e7ded31cb5f8e9d52b5c02be1c48c9ad6f4"
         },
         "functions/page.ts": {
           "1": "9343f40eb3922f30bce3876e20924a611de6a83c62acd35848b72e65b73e4cb1",
           "2": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "3": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "4": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
-          "5": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c"
+          "5": "7ac5087930ddcb9326499ed33062c47ccd0b595ce2362b997fdc464ab7b662b0",
+          "6": "d8bb36e0841f5e7bd9503aa94b6d4b0ee5d2eaffe12c5eebd429bb1507a6dada",
+          "7": "21891fd5968764dfbb8ade305e8d14000a02b3d373ef7a57b62cde6c518b3c46",
+          "8": "5034243d0701a06f6a710615e384762dea56a60513d3283bd48313fc1f0f1d11",
+          "9": "5034243d0701a06f6a710615e384762dea56a60513d3283bd48313fc1f0f1d11"
         }
       },
       "notes": {
@@ -281,9 +289,13 @@
         "2": "Optional explain section, top-bar nav links, subhead as paragraphs; renderArticle for a longer piece in the same look; Pyramid's new subhead in FLEET",
         "3": "Pyramid's headline: for personal AI agents",
         "4": "Pyramid's subhead wording",
-        "5": "Pyramid's subhead: concrete examples, less to explain"
+        "5": "v5: action button, notice and head options; Grok mark; WhatsApp MCP's own headline and subhead in FLEET",
+        "6": "v6: a second button beside the action (GitHub gets its logo); the chat's input grows as the question is typed; WhatsApp MCP's new subhead",
+        "7": "v7: the GitHub button is as tall as the one beside it",
+        "8": "v8: an icon on the action button, the WhatsApp mark, the chat scrolls with the answer, guidance for the chat in the README; WhatsApp MCP's new headline",
+        "9": "Pyramid's subhead: concrete examples, less to explain (merged from main's v5)"
       },
-      "version": 5
+      "version": 9
     },
     "login": {
       "current_files": [

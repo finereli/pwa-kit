@@ -20,12 +20,23 @@ Write the app's `landing.ts` as a `LandingContent` object and serve `renderLandi
 
 - `name`, `icon` (an inline SVG, sized by the page) and `theme` (the accent, light and dark, and the tinted band behind the hero).
 - The first screen: `headline`, `subhead` (a string, or paragraphs for a short second line), `install` (the first step as tabs; Claude, Claude Code and ChatGPT tabs get their logos by name) and `picture`: either `{ kind: 'claude', q, a, connector }`, a chat in Claude played once with the app as a connector chip, or `{ kind: 'html', html }` for the app's own picture (a phone with the app on it).
+- Optional for the first screen: `action` (a button under the subhead, when the first step is a page of its own, as on WhatsApp MCP, with an optional quieter `second` beside it, such as GitHub), `notice` (trusted HTML above it, such as a waitlist when full) and `head` (the app's icons, social card or extra CSS). Tabs named Grok get its logo too.
 - The persuasion: `before`, `after`, `bridge` (steps can carry extra trusted HTML), `worth` (the rest of the benefits and open objections), `closing`.
 - `explain` (optional): an idea the reader needs to see why this product is different, after the steps, with an optional link to read more (Pyramid: memory versus a database, linking its article).
 - `more`: the other Fleet products to show, by name, each with why it goes with this one.
 - `nav` (optional): top bar links before `topLink`, such as an article.
 
 `renderArticle(article)` puts a longer piece in the same look (top bar, type, accent, one readable column, an optional close back to the start). The body is trusted HTML. Serve it with `landingResponse(html)` on its own path.
+
+## The chat in the picture
+
+The chat is a short film of the product working, and it should feel like watching someone use the real app:
+
+- Write the scene as one realistic exchange: a question a real person would type, and an answer that shows what only this product makes possible. Keep the answer to a few sentences, so it fits the window on a phone.
+- Play it once, when it's on screen, and stop on the finished conversation. With reduced motion, show the finished conversation at once.
+- Type the question at a human pace, into an input that grows with it, so the whole question stays readable.
+- Keep the newest line in view: when the answer runs past the bottom of the window, scroll up with it, the way the app would.
+- Show the product as a connector in the assistant's own look (Claude's colours, serif replies, its mark), never as a chatbot of its own.
 
 ## Changing it
 
