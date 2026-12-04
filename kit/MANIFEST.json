@@ -263,18 +263,21 @@
       "files": {
         "functions/fleet.ts": {
           "1": "702263b295a2618de8076d1b5d3edff9fa0ecc6e5e8af4ef80edc475c6b6dfdc",
-          "2": "a2e4789ce590454f59089a608a39dc44f52e1acbd1cc3bf88d4dac542a2a1a93"
+          "2": "a2e4789ce590454f59089a608a39dc44f52e1acbd1cc3bf88d4dac542a2a1a93",
+          "3": "3edca23e9f52f60665fbcc9171b1b835b1d9a82aa103663ddb6cf3d6c5893e82"
         },
         "functions/page.ts": {
           "1": "9343f40eb3922f30bce3876e20924a611de6a83c62acd35848b72e65b73e4cb1",
-          "2": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c"
+          "2": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
+          "3": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c"
         }
       },
       "notes": {
         "1": "initial: the Fleet's shared landing page (first screen, before/after/bridge, worth knowing, closing, one more thing), a chat in Claude as the picture, the Fleet registry, from Pyramid",
-        "2": "Optional explain section, top-bar nav links, subhead as paragraphs; renderArticle for a longer piece in the same look; Pyramid's new subhead in FLEET"
+        "2": "Optional explain section, top-bar nav links, subhead as paragraphs; renderArticle for a longer piece in the same look; Pyramid's new subhead in FLEET",
+        "3": "Pyramid's headline: for personal AI agents"
       },
-      "version": 2
+      "version": 3
     },
     "login": {
       "current_files": [
