@@ -20,6 +20,7 @@ Write the app's `landing.ts` as a `LandingContent` object and serve `renderLandi
 
 - `name`, `icon` (an inline SVG, sized by the page) and `theme` (the accent, light and dark, and the tinted band behind the hero).
 - The first screen: `headline`, `subhead` (a string, or paragraphs for a short second line), `install` (the first step as tabs; Claude, Claude Code and ChatGPT tabs get their logos by name) and `picture`: either `{ kind: 'claude', q, a, connector }`, a chat in Claude played once with the app as a connector chip, or `{ kind: 'html', html }` for the app's own picture (a phone with the app on it).
+- Optional for the first screen: `action` (a button under the subhead, when the first step is a page of its own, as on WhatsApp MCP), `notice` (trusted HTML above it, such as a waitlist when full) and `head` (the app's icons, social card or extra CSS). Tabs named Grok get its logo too.
 - The persuasion: `before`, `after`, `bridge` (steps can carry extra trusted HTML), `worth` (the rest of the benefits and open objections), `closing`.
 - `explain` (optional): an idea the reader needs to see why this product is different, after the steps, with an optional link to read more (Pyramid: memory versus a database, linking its article).
 - `more`: the other Fleet products to show, by name, each with why it goes with this one.

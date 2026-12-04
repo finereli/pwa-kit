@@ -1,4 +1,4 @@
-// pwa-kit: landing/functions/page.ts v4
+// pwa-kit: landing/functions/page.ts v5
 /**
  * page.ts - the landing page shared by the Fleet (Pyramid, WhatsApp MCP, Mesh, Slow Reader...).
  *
@@ -15,7 +15,7 @@
  * renderArticle() puts a longer piece (an opinion article linked from the page) in the same
  * look: the same top bar, type and accent, one readable column, and a close back to the start.
  */
-import { FLEET, claudeMark, openaiMark, type FleetProduct } from './fleet.js';
+import { FLEET, claudeMark, grokMark, openaiMark, type FleetProduct } from './fleet.js';
 
 export interface InstallTab { tab: string; how: string; code: string }
 export interface Link { label: string; href: string }
@@ -35,7 +35,14 @@ export interface LandingContent {
   headline: string;
   /** One paragraph, or several (a short second line such as what it works with). */
   subhead: string | string[];
-  /** The first step, as tabs (the first tab is the default). Logos for Claude, Claude Code and ChatGPT are added by name. */
+  /** A button under the subhead, for a product whose first step is a page of its own (WhatsApp MCP:
+   *  sign in and link the phone), with an optional small line beside it. */
+  action?: { label: string; href: string; note?: string };
+  /** Trusted HTML above the action, for a state worth saying first (full, with a waitlist form). */
+  notice?: string;
+  /** Trusted HTML for <head>: the app's icons, social card, extra CSS. */
+  head?: string;
+  /** The first step, as tabs (the first tab is the default). Logos for Claude, Claude Code, ChatGPT and Grok are added by name. */
   install?: { label: string; tabs: InstallTab[] };
   /** The hero picture: a chat in Claude, or the app's own trusted HTML. */
   picture:
@@ -81,7 +88,7 @@ export interface ArticleContent {
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const sized = (svg: string, n: number) => svg.replace(/width="[^"]*"/, `width="${n}"`).replace(/height="[^"]*"/, `height="${n}"`);
 
-const TAB_MARKS: Record<string, string> = { 'Claude Code': claudeMark(15), Claude: claudeMark(15), ChatGPT: openaiMark(15) };
+const TAB_MARKS: Record<string, string> = { 'Claude Code': claudeMark(15), Claude: claudeMark(15), ChatGPT: openaiMark(15), Grok: grokMark(15) };
 const sendIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
 const arrowIcon = '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
@@ -130,6 +137,9 @@ h3 { font: 700 1.15rem/1.3 ${F}; margin: 0 0 6px; }
 .hero-text { grid-area: text; } .picture { grid-area: picture; margin: 0; } .install { grid-area: install; }
 .lede { font-size: 1.05rem; line-height: 1.5; margin: 0; }
 .lede + .lede { margin-top: 12px; }
+.action { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 26px; }
+.action .small { margin: 0; color: var(--muted); }
+.notice { margin-top: 22px; }
 @media (min-width: 940px) {
   .hero { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); grid-template-areas: "text picture" "install picture"; column-gap: 64px; row-gap: 28px; align-items: end; padding-top: 64px; padding-bottom: 80px; }
   .install { align-self: start; }
@@ -145,7 +155,7 @@ h3 { font: 700 1.15rem/1.3 ${F}; margin: 0 0 6px; }
 @media (max-width: 480px) { .install .tabs { flex-wrap: nowrap; gap: 0; } .install .tab { padding: 8px 6px; font-size: 13px; gap: 4px; white-space: nowrap; } .install .tab .mark { width: 13px; height: 13px; } }
 .panel p { font-size: 15px; line-height: 1.45; color: var(--muted); margin: 0 0 10px; max-width: none; }
 .copyrow { display: flex; gap: 8px; align-items: stretch; }
-.copyrow code { flex: 1; display: block; padding: 10px 11px; border-radius: 10px; font-size: 12.5px; white-space: normal; overflow-x: auto; }
+.copyrow code { flex: 1; display: block; padding: 10px 11px; border-radius: 10px; font-size: 12.5px; white-space: normal; overflow-wrap: anywhere; }
 @media (min-width: 940px) { .copyrow code { font-size: 14px; padding: 11px 12px; } }
 .copy { flex: none; font: 700 14px/1 ${F}; padding: 0 12px; border-radius: 10px; border: 0; background: var(--accent); color: var(--accent-ink); cursor: pointer; }
 
@@ -339,7 +349,7 @@ function moreCards(more: NonNullable<LandingContent['more']>): string {
 }
 
 /** The whole page, as one HTML string. Render it once at startup and serve it. */
-function head(c: { title: string; description: string; theme: LandingContent['theme'] }): string {
+function head(c: { title: string; description: string; theme: LandingContent['theme']; head?: string }): string {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -350,7 +360,7 @@ function head(c: { title: string; description: string; theme: LandingContent['th
 <meta property="og:title" content="${esc(c.title)}">
 <meta property="og:description" content="${esc(c.description)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800&display=swap" rel="stylesheet">
-<style>${css(c.theme)}</style>
+<style>${css(c.theme)}</style>${c.head ?? ''}
 </head>`;
 }
 
@@ -386,6 +396,8 @@ ${topBar(c)}
   <div class="hero-text">
     <h1>${esc(c.headline)}</h1>
     ${(Array.isArray(c.subhead) ? c.subhead : [c.subhead]).map((p) => `<p class="lede">${esc(p)}</p>`).join('')}
+    ${c.notice ? `<div class="notice">${c.notice}</div>` : ''}
+    ${c.action ? `<div class="action"><a class="button" href="${esc(c.action.href)}">${esc(c.action.label)}</a>${c.action.note ? `<p class="small">${esc(c.action.note)}</p>` : ''}</div>` : ''}
   </div>
   ${pic.kind === 'claude' ? claudeWindow(c, pic) : `<figure class="picture" aria-label="${esc(pic.caption)}">${pic.html}</figure>`}
   ${c.install ? `<div class="install" id="install">
