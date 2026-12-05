@@ -393,6 +393,20 @@
       },
       "version": 3
     },
+    "notify": {
+      "current_files": [
+        "functions/notify.ts"
+      ],
+      "files": {
+        "functions/notify.ts": {
+          "1": "54397e72af5c768d526a6abad8612116ac8800ca35ae2ffda981ba2a2ddd650d"
+        }
+      },
+      "notes": {
+        "1": "Operator emails through Cloudflare's send_email binding, and isMilestone, from WhatsApp MCP and Pyramid"
+      },
+      "version": 1
+    },
     "pin-auth": {
       "current_files": [
         "functions/api/_middleware.ts",
