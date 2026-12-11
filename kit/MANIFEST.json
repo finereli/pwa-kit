@@ -269,6 +269,7 @@
           "13": "cbf7dfbe70c21d1b9d7e44ba4cf10e7ded31cb5f8e9d52b5c02be1c48c9ad6f4",
           "14": "d5c62d5e47a404dcf20488cc5a9de1e42f4394365f521ef6e8ad4fa230c86609",
           "15": "9a579530990679544b920b73104d194db6eaea2347cb7342b9958c60219a7db1",
+          "16": "820dda3e176e9032ac0052a6d3658463a9a13faa6dcfe65efb41a7a956732d4a",
           "2": "a2e4789ce590454f59089a608a39dc44f52e1acbd1cc3bf88d4dac542a2a1a93",
           "3": "3edca23e9f52f60665fbcc9171b1b835b1d9a82aa103663ddb6cf3d6c5893e82",
           "4": "3be68dcf35352abd48343c53cc8f30304d5724e89074b6898a29290f375e7c3d",
@@ -286,6 +287,7 @@
           "13": "d84efe4008aae91ab7621b5198a4acaa28bb74ef09f95dbe5f0093b16e84e328",
           "14": "d84efe4008aae91ab7621b5198a4acaa28bb74ef09f95dbe5f0093b16e84e328",
           "15": "d84efe4008aae91ab7621b5198a4acaa28bb74ef09f95dbe5f0093b16e84e328",
+          "16": "71ed82e44e052a6d830d3d1ddeb8785e5832e2f10405b71e6da9887bb8c4c124",
           "2": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "3": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "4": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
@@ -304,6 +306,7 @@
         "13": "Tab logos never shrink (ChatGPT and Grok collapsed on narrow phones); install addresses wrap at a slash",
         "14": "Pyramid's subhead leads with what's new",
         "15": "Pyramid's subhead: long-term benefits",
+        "16": "Gemini mark for install tabs",
         "2": "Optional explain section, top-bar nav links, subhead as paragraphs; renderArticle for a longer piece in the same look; Pyramid's new subhead in FLEET",
         "3": "Pyramid's headline: for personal AI agents",
         "4": "Pyramid's subhead wording",
@@ -313,7 +316,7 @@
         "8": "v8: an icon on the action button, the WhatsApp mark, the chat scrolls with the answer, guidance for the chat in the README; WhatsApp MCP's new headline",
         "9": "Pyramid's subhead: concrete examples, less to explain (merged from main's v5)"
       },
-      "version": 15
+      "version": 16
     },
     "login": {
       "current_files": [
