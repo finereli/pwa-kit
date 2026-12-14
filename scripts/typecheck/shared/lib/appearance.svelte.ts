@@ -1,4 +1,4 @@
-// pwa-kit: theme/lib/appearance.svelte.ts v2
+// pwa-kit: theme/lib/appearance.svelte.ts v3
 // Light, dark or follow the device. One rune state shared by the sidebar's
 // toggle and the Theme page, so they never disagree. The choice is per device
 // (localStorage, like the kit's dark mode); "device" is no stored value at all,

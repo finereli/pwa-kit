@@ -1,4 +1,4 @@
-<!-- pwa-kit: install/ui/InstallBanner.svelte v4 -->
+<!-- pwa-kit: install/ui/InstallBanner.svelte v5 -->
 <script lang="ts">
   // Install nudge: a small card that drops in from the top, just under the
   // top bar, not a modal. The top is free in most layouts (a composer, a
