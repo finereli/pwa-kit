@@ -143,6 +143,15 @@ Keep it simple. One primary breakpoint:
 
 At the breakpoint: sidebar becomes permanent, hamburger hides, font size can step up to 18px base.
 
+### Room and input are separate questions
+
+A breakpoint answers how much room the window has. It says nothing about whether there's a mouse. A laptop window tiled to half the screen (Omarchy, any tiling desktop) is narrow and has a mouse; a tablet held sideways is wide and has fingers. Decide each thing by the question it depends on:
+
+- **Room** (`min-width`, `min-aspect-ratio`): layout. Sidebar permanent or a drawer, one page or two (Slow Reader shows a two-page spread at `(min-width: 1000px) and (min-aspect-ratio: 5/4)`), content width.
+- **Input** (`(hover: hover) and (pointer: fine)`, a mouse or trackpad): how things are operated. The text cursor over selectable text, controls that are only worth having with a mouse (Slow Reader's page-turn chevrons, with margins made for them even in a narrow window), hover-revealed actions, Enter to send in a chat box.
+
+`pointer` and `hover` describe the primary pointer. A touchscreen laptop reports `fine` even while it's being touched, and an iPad with a trackpad reports `coarse`. Where that matters, decide per event instead: `e.pointerType === 'mouse'` on a pointer event (Slow Reader waits a beat after a mouse click in case it's a double-click; a finger never waits). In script, `matchMedia('(pointer: fine)').matches` read at the moment of the keypress, not once at startup.
+
 ## Scroll and overscroll
 
 ### Structural scroll control

@@ -252,7 +252,7 @@ textarea:focus {
 }
 ```
 
-Auto-resize the textarea as the user types. On desktop, Enter sends; on mobile, Enter creates a newline (send via button).
+Auto-resize the textarea as the user types. With a keyboard and mouse, Enter sends and Shift+Enter is a new line; on a phone, Enter is a new line and the button sends. Decide by input, not window size (shell.md, "Room and input are separate questions"): `if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && matchMedia('(pointer: fine)').matches)`. `isComposing` keeps Enter from sending while an input method (Chinese, Japanese) is mid-word.
 
 ### Date line separator
 
