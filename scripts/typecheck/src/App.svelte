@@ -58,7 +58,7 @@
          when you ask which version they're on. -->
     <div class="footer-row">
       {#if auth.signedIn}
-        <AccountMenu name={auth.user?.name || auth.user?.email || ''} picture={auth.user?.picture || null} tabindex={menuOpen ? 0 : -1}>
+        <AccountMenu name={auth.user?.name || auth.user?.email || ''} picture={auth.user?.picture || null}>
           {#snippet menu(close)}
             <button role="menuitem" onclick={() => { close(); auth.signOut() }}>Sign out</button>
           {/snippet}
@@ -66,7 +66,7 @@
       {:else}
         <span class="grow"></span>
       {/if}
-      <ResetButton tabindex={menuOpen ? 0 : -1} />
+      <ResetButton />
       <span class="build">v{__BUILD__}</span>
     </div>
   {/snippet}

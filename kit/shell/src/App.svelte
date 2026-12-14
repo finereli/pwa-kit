@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/src/App.svelte v15 -->
+<!-- pwa-kit: shell/src/App.svelte v16 -->
 <script lang="ts">
   // Shell template: login gate, top bar, one scrolling body, drawer. Replace
   // the views; keep the structure. See reference/shell.md.
@@ -58,7 +58,7 @@
          when you ask which version they're on. -->
     <div class="footer-row">
       {#if auth.signedIn}
-        <AccountMenu name={auth.user?.name || auth.user?.email || ''} picture={auth.user?.picture || null} tabindex={menuOpen ? 0 : -1}>
+        <AccountMenu name={auth.user?.name || auth.user?.email || ''} picture={auth.user?.picture || null}>
           {#snippet menu(close)}
             <button role="menuitem" onclick={() => { close(); auth.signOut() }}>Sign out</button>
           {/snippet}
@@ -66,7 +66,7 @@
       {:else}
         <span class="grow"></span>
       {/if}
-      <ResetButton tabindex={menuOpen ? 0 : -1} />
+      <ResetButton />
       <span class="build">v{__BUILD__}</span>
     </div>
   {/snippet}

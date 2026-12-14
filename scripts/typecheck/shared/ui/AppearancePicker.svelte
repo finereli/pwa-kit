@@ -29,7 +29,7 @@
     border-radius: 999px; background: var(--bg-message, var(--bg-hover));
   }
   .mode { padding: 7px 14px; border-radius: 999px; font-size: 0.85rem; color: var(--text-secondary); }
-  .mode:hover { color: var(--text-primary); }
+  @media (hover: hover) { .mode:hover { color: var(--text-primary); } }
   .mode.on { background: var(--bg-surface); color: var(--text-primary); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12); }
   .mode:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 </style>

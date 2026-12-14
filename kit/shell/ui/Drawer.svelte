@@ -1,10 +1,17 @@
-<!-- pwa-kit: shell/ui/Drawer.svelte v15 -->
+<!-- pwa-kit: shell/ui/Drawer.svelte v16 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
+  import { MediaQuery } from 'svelte/reactivity'
   // Slide-in navigation drawer that becomes a permanent sidebar on desktop
   // (>= 768px, matched by the .shell margin in App.svelte). Slides from the
   // start edge in either direction. Escape closes it; the host closes it on
   // any navigation (router.onChange) so the back button works too.
+  //
+  // On desktop it is never `open`, it is just there: `shown` is either. While
+  // not shown it is `inert` (out of the tab order and the accessibility tree,
+  // footer included), so neither the entries nor the host's footer controls
+  // juggle tabindex. Keyed on `open` alone, the permanent sidebar was
+  // aria-hidden with tabindex -1 on every desktop, and Tab never reached it.
   //
   // Props: open, onclose, entries [{ label, hash, current, count? }] for a
   // flat list, or groups [{ title?, entries }] for titled sections (an admin
@@ -22,6 +29,9 @@
     brand?: Snippet; list?: Snippet; footer?: Snippet; closeLabel?: string
   } = $props()
   const sections = $derived(groups ?? [{ entries }])
+  // Same breakpoint as the @media rule below and the .shell margin in App.svelte.
+  const permanent = new MediaQuery('min-width: 768px')
+  const shown = $derived(open || permanent.current)
 
   function go(hash: string) {
     location.hash = hash
@@ -33,7 +43,7 @@
 
 <button class="scrim" class:open aria-label={closeLabel} tabindex={open ? 0 : -1} onclick={() => onclose?.()}></button>
 
-<nav class="drawer" class:open aria-hidden={!open}>
+<nav class="drawer" class:open inert={!shown}>
   {#if brand}
     <div class="brand">{@render brand()}</div>
   {/if}
@@ -47,7 +57,7 @@
         {#if g.title}<li class="section-label">{g.title}</li>{/if}
         {#each g.entries as e}
           <li>
-            <button class:current={e.current} onclick={() => go(e.hash)} tabindex={open ? 0 : -1}>
+            <button class:current={e.current} onclick={() => go(e.hash)}>
               {e.label}
               {#if e.count}<span class="count">{e.count}</span>{/if}
             </button>
@@ -160,7 +170,7 @@
     color: var(--text-secondary);
     transition: background 0.15s;
   }
-  ul button:hover { background: var(--bg-hover); }
+  @media (hover: hover) { ul button:hover { background: var(--bg-hover); } }
   ul button.current {
     background: var(--bg-hover);
     color: var(--accent-text);

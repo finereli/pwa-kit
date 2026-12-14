@@ -24,7 +24,7 @@ The worker takes over as soon as it has downloaded. Precache means instant offli
 
 1. A new worker taking over fires `controllerchange`. That is the signal. (Not workbox-window's `isUpdate`, which is false for any page that loaded uncontrolled: first visit, hard refresh. That was the previous bug: the update button did nothing.)
 2. If nobody is looking, reload on the spot: the app is in the background, or it just launched (`performance.now() < 10s`) and hasn't been touched (no pointerdown/keydown yet).
-3. Otherwise `available` turns on. The drawer's reload icon lights up in the accent colour with the label "tap to update"; a tap reloads now. Sending the app to the background applies it silently.
+3. Otherwise `available` turns on. The drawer's reload icon lights up in the accent colour with the label "Update now"; a click or tap reloads now. Sending the app to the background applies it silently.
 4. The host can veto the silent moments with `canReload`: `() => !player.playing` in a media app (a reload would cut off a meditation), `() => !uploadQueue.hasActive()` in an admin, `() => !anyStreaming` in a chat app. The update just waits for the next quiet moment.
 5. Check for a new version on launch, on every return to the foreground, and hourly while open. Register the worker yourself; don't use `virtual:pwa-register`.
 

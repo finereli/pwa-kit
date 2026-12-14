@@ -1,4 +1,4 @@
-<!-- pwa-kit: theme/ui/AccentPicker.svelte v2 -->
+<!-- pwa-kit: theme/ui/AccentPicker.svelte v3 -->
 <script lang="ts">
   // Preset swatches plus a rainbow circle that opens the native colour picker.
   // `value` is the saved accent (null = the default); `onpick` saves (null for

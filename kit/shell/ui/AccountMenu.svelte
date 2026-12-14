@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/ui/AccountMenu.svelte v15 -->
+<!-- pwa-kit: shell/ui/AccountMenu.svelte v16 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   // The account button at the start of the drawer footer: avatar (or an
@@ -52,7 +52,8 @@
     max-width: 100%; padding: 4px 8px 4px 4px; margin-inline-start: -4px;
     border-radius: var(--radius); color: var(--text-primary); text-align: start;
   }
-  .who:hover, .who[aria-expanded='true'] { background: var(--bg-hover); }
+  .who[aria-expanded='true'] { background: var(--bg-hover); }
+  @media (hover: hover) { .who:hover { background: var(--bg-hover); } }
   .avatar { width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
   .avatar.initial {
     display: grid; place-items: center;
@@ -71,5 +72,5 @@
     padding: 8px 10px; border-radius: 6px;
     color: var(--text-primary); font-size: 0.85rem; text-align: start;
   }
-  .menu :global(button:hover) { background: var(--bg-hover); }
+  @media (hover: hover) { .menu :global(button:hover) { background: var(--bg-hover); } }
 </style>

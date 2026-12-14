@@ -1,4 +1,4 @@
-<!-- pwa-kit: push/ui/PushBanner.svelte v6 -->
+<!-- pwa-kit: push/ui/PushBanner.svelte v7 -->
 <script lang="ts">
   // The notifications ask: the same card as InstallBanner (kit install/),
   // dropping in from the top. A tap on it is the user gesture the permission
@@ -145,5 +145,5 @@
     opacity: 0.55;
     transition: opacity 0.15s;
   }
-  .close:hover { opacity: 1; }
+  @media (hover: hover) { .close:hover { opacity: 1; } }
 </style>

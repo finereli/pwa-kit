@@ -5,9 +5,11 @@
   // player or a tab bar owns the bottom) and it's where the eye starts.
   // Shows when `when` turns true (after demonstrated engagement - ten
   // seconds of playback, a first message sent), never in standalone mode.
-  // One tap installs directly where the browser supports it (Android:
-  // the captured beforeinstallprompt), otherwise reveals the manual steps for
-  // the platform. Dismiss is session-only on purpose: the lasting "stop
+  // One tap installs directly where the browser supports it (Android and
+  // desktop Chromium: the captured beforeinstallprompt), otherwise reveals the
+  // manual steps for the platform. With a mouse and no prompt (Safari on a
+  // Mac, Firefox) it stays away: the manual steps are a phone's, and there
+  // was nothing to click. Dismiss is session-only on purpose: the lasting "stop
   // showing this" is having installed.
   //
   // Needs the inline capture in index.html (window.__pwaInstallPrompt) and
@@ -28,7 +30,7 @@
 
   let {
     when = false,
-    text = 'Tap here to install the app',
+    text = 'Install the app',
     closeLabel = 'Close',
     iosSteps = 'Tap',
     iosThen = 'then "Add to Home Screen"',
@@ -48,11 +50,14 @@
   let installPrompt = $state<BeforeInstallPromptEvent | null>(typeof window !== 'undefined' ? window.__pwaInstallPrompt ?? null : null)
 
   const isIOS = typeof navigator !== 'undefined' && /iPad|iPhone|iPod/.test(navigator.userAgent)
+  // A mouse, by the primary pointer (reference/shell.md, "Room and input").
+  const desktop = typeof matchMedia !== 'undefined' && matchMedia('(hover: hover) and (pointer: fine)').matches
 
   $effect(() => {
     // Installed (here, or seen installed from this browser): nothing to ask.
     if (installed() || dismissed) return
-    if (when) visible = true
+    // installPrompt is read here, so a prompt that arrives later shows it.
+    if (when && (installPrompt || !desktop)) visible = true
   })
 
   function onBeforeInstall(e: Event) {
@@ -165,7 +170,7 @@
     opacity: 0.55;
     transition: opacity 0.15s;
   }
-  .close:hover { opacity: 1; }
+  @media (hover: hover) { .close:hover { opacity: 1; } }
   .steps { flex-basis: 100%; margin-top: 6px; }
   .steps p {
     font-size: 0.8rem;

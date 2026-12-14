@@ -62,7 +62,7 @@
     opacity: 0.9;
     transition: background 0.15s, opacity 0.15s;
   }
-  .lead:hover { background: rgba(255, 255, 255, 0.12); opacity: 1; }
+  @media (hover: hover) { .lead:hover { background: rgba(255, 255, 255, 0.12); opacity: 1; } }
   @media (min-width: 768px) {
     .lead.menu-btn { visibility: hidden; }
   }

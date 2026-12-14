@@ -34,7 +34,7 @@
     color: var(--text-secondary);
     text-decoration: none;
   }
-  .up:hover { color: var(--text-primary); }
+  @media (hover: hover) { .up:hover { color: var(--text-primary); } }
   @media (min-width: 768px) {
     .up { display: inline-flex; }
   }

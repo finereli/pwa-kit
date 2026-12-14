@@ -316,7 +316,7 @@ These are the house timing signature. Use them consistently.
 
 ## Small patterns that are pure feel
 
-- `@media (hover: none)` to make hover-revealed actions always visible on touch devices
+- Hover styles go inside `@media (hover: hover)`: on a phone a tapped button otherwise keeps its hover colour until the next tap elsewhere. The reverse, `@media (hover: none)`, makes hover-revealed actions always visible on touch devices.
 - `dir="auto"` on textareas, titles, and prose blocks for bilingual users
 - RTL islands: `direction: ltr` forced on progress bars, timecodes; `tabular-nums` on all timecodes to prevent RTL jitter
 - Inline SVG icons from path data, never a web font - icon fonts leave controls blank until loaded

@@ -34,7 +34,8 @@
           "4": "b344c8f8ccd1a62f21dabb1270d6153057491cee70369f33e68ffb80b575e369",
           "5": "b344c8f8ccd1a62f21dabb1270d6153057491cee70369f33e68ffb80b575e369",
           "6": "b344c8f8ccd1a62f21dabb1270d6153057491cee70369f33e68ffb80b575e369",
-          "7": "b344c8f8ccd1a62f21dabb1270d6153057491cee70369f33e68ffb80b575e369"
+          "7": "b344c8f8ccd1a62f21dabb1270d6153057491cee70369f33e68ffb80b575e369",
+          "8": "b344c8f8ccd1a62f21dabb1270d6153057491cee70369f33e68ffb80b575e369"
         },
         "functions/api/_config.ts": {
           "1": "c7f0a15d99b8cd0f40b76af9d746345307a0f6e8f6e2130fea12ce1d12a35649",
@@ -43,7 +44,8 @@
           "4": "f0f2c70ed316b6ab3160bf4d6c2ea30262be1a1b274bf81016f07c2543cb1efd",
           "5": "f0f2c70ed316b6ab3160bf4d6c2ea30262be1a1b274bf81016f07c2543cb1efd",
           "6": "f0f2c70ed316b6ab3160bf4d6c2ea30262be1a1b274bf81016f07c2543cb1efd",
-          "7": "f0f2c70ed316b6ab3160bf4d6c2ea30262be1a1b274bf81016f07c2543cb1efd"
+          "7": "f0f2c70ed316b6ab3160bf4d6c2ea30262be1a1b274bf81016f07c2543cb1efd",
+          "8": "f0f2c70ed316b6ab3160bf4d6c2ea30262be1a1b274bf81016f07c2543cb1efd"
         },
         "functions/api/_middleware.ts": {
           "1": "5fe58c8de8299c54bde11fb4ce45e423c7f834df5fe9818e6ba271a945341d21",
@@ -52,7 +54,8 @@
           "4": "1d62fa01300cec68745767346a2ab00c4b70e486a51f0d3b666e32d36765fb3d",
           "5": "fbd0f6ff64c62c19ff568323a928f3d96a24e6c11d42e68c40f9cfb2331accc0",
           "6": "fbd0f6ff64c62c19ff568323a928f3d96a24e6c11d42e68c40f9cfb2331accc0",
-          "7": "fbd0f6ff64c62c19ff568323a928f3d96a24e6c11d42e68c40f9cfb2331accc0"
+          "7": "fbd0f6ff64c62c19ff568323a928f3d96a24e6c11d42e68c40f9cfb2331accc0",
+          "8": "fbd0f6ff64c62c19ff568323a928f3d96a24e6c11d42e68c40f9cfb2331accc0"
         },
         "functions/api/auth.ts": {
           "1": "7314f0836f9c04a367cc79f35b0f5bbaa34ebc1c394a0db169af08c6dcc261ac",
@@ -61,7 +64,8 @@
           "4": "7314f0836f9c04a367cc79f35b0f5bbaa34ebc1c394a0db169af08c6dcc261ac",
           "5": "126844d7fff65980c354f1a9e959da6c650e71e68fec036cddfdbad0f8ab5286",
           "6": "126844d7fff65980c354f1a9e959da6c650e71e68fec036cddfdbad0f8ab5286",
-          "7": "126844d7fff65980c354f1a9e959da6c650e71e68fec036cddfdbad0f8ab5286"
+          "7": "126844d7fff65980c354f1a9e959da6c650e71e68fec036cddfdbad0f8ab5286",
+          "8": "126844d7fff65980c354f1a9e959da6c650e71e68fec036cddfdbad0f8ab5286"
         },
         "functions/google-token.ts": {
           "1": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87",
@@ -70,7 +74,8 @@
           "4": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87",
           "5": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87",
           "6": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87",
-          "7": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87"
+          "7": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87",
+          "8": "31609e472cca01f4199a248da7e323c42e9d19631fcd7f619663de5bf2068c87"
         },
         "functions/sessions.ts": {
           "1": "69f80601c30f95d7dfaa9b1ab073674bbf64304ea4f37984a66993ddb5dbd083",
@@ -79,7 +84,8 @@
           "4": "69f80601c30f95d7dfaa9b1ab073674bbf64304ea4f37984a66993ddb5dbd083",
           "5": "69f80601c30f95d7dfaa9b1ab073674bbf64304ea4f37984a66993ddb5dbd083",
           "6": "69f80601c30f95d7dfaa9b1ab073674bbf64304ea4f37984a66993ddb5dbd083",
-          "7": "7f8ad7df237af00e696d1203c8f9c863e944ac42b802facc24b26b8f2a4c2b31"
+          "7": "7f8ad7df237af00e696d1203c8f9c863e944ac42b802facc24b26b8f2a4c2b31",
+          "8": "7f8ad7df237af00e696d1203c8f9c863e944ac42b802facc24b26b8f2a4c2b31"
         },
         "lib/auth.example.ts": {
           "1": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca",
@@ -88,7 +94,8 @@
           "4": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca",
           "5": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca",
           "6": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca",
-          "7": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca"
+          "7": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca",
+          "8": "b29e5c993cbc79cf369e8615c394a1293d695556d14fa84c90cac38d0fd991ca"
         },
         "lib/google-auth.svelte.ts": {
           "1": "68dc9c9cf7a61e52ec61ad39a79558e876677208319ebed3fd0e3f7d6d160bb2",
@@ -97,7 +104,8 @@
           "4": "68dc9c9cf7a61e52ec61ad39a79558e876677208319ebed3fd0e3f7d6d160bb2",
           "5": "68dc9c9cf7a61e52ec61ad39a79558e876677208319ebed3fd0e3f7d6d160bb2",
           "6": "68dc9c9cf7a61e52ec61ad39a79558e876677208319ebed3fd0e3f7d6d160bb2",
-          "7": "42d8c4f1e33603d11ba5f77af4f6715585c34c08d00be37b3edede6b7fcc2610"
+          "7": "42d8c4f1e33603d11ba5f77af4f6715585c34c08d00be37b3edede6b7fcc2610",
+          "8": "42d8c4f1e33603d11ba5f77af4f6715585c34c08d00be37b3edede6b7fcc2610"
         },
         "ui/Login.svelte": {
           "1": "bed9574a231cbdfada9ec60acdfd69bf393731afdfc0c395de349dd1d0c314d0",
@@ -106,7 +114,8 @@
           "4": "22dcaaf41b941e6b9f19d0d224f513aa2bca9d6ffa26d9af860af7ae883b37d4",
           "5": "22dcaaf41b941e6b9f19d0d224f513aa2bca9d6ffa26d9af860af7ae883b37d4",
           "6": "98029679c7560aebed44b295407b8f5f6f39255976d2be585db205fb3260c9e2",
-          "7": "98029679c7560aebed44b295407b8f5f6f39255976d2be585db205fb3260c9e2"
+          "7": "98029679c7560aebed44b295407b8f5f6f39255976d2be585db205fb3260c9e2",
+          "8": "41421404dfffcef9d1c2ed6842b1ad8cff7070ee52e79483b01bdbfd5db737b0"
         }
       },
       "notes": {
@@ -116,9 +125,10 @@
         "4": "Login compact mode",
         "5": "functions/api import depth assumes shared/ beside the app dir",
         "6": "Login denied state (admin apps)",
-        "7": "dev identity is a placeholder (dev@example.com), not the author's account"
+        "7": "dev identity is a placeholder (dev@example.com), not the author's account",
+        "8": "hover styles under (hover: hover), so taps don't leave them stuck on phones"
       },
-      "version": 7
+      "version": 8
     },
     "chat": {
       "current_files": [
@@ -232,28 +242,32 @@
       ],
       "files": {
         "lib/installed.ts": {
-          "4": "a3d0ef50911d71ba2cf571be0c62023490eb3801814162b1e4474aef5d79b502"
+          "4": "a3d0ef50911d71ba2cf571be0c62023490eb3801814162b1e4474aef5d79b502",
+          "5": "a3d0ef50911d71ba2cf571be0c62023490eb3801814162b1e4474aef5d79b502"
         },
         "src/pwa-install.d.ts": {
           "1": "cf4f58236277ae3496d1f1be09477c458e253e2d85b7a17f710184cb383b2663",
           "2": "cf4f58236277ae3496d1f1be09477c458e253e2d85b7a17f710184cb383b2663",
           "3": "cf4f58236277ae3496d1f1be09477c458e253e2d85b7a17f710184cb383b2663",
-          "4": "cf4f58236277ae3496d1f1be09477c458e253e2d85b7a17f710184cb383b2663"
+          "4": "cf4f58236277ae3496d1f1be09477c458e253e2d85b7a17f710184cb383b2663",
+          "5": "cf4f58236277ae3496d1f1be09477c458e253e2d85b7a17f710184cb383b2663"
         },
         "ui/InstallBanner.svelte": {
           "1": "28bcc747e1b8e25a14ee95c03e844f5f43eab82e99e83bb5e3174f4a61d07e1f",
           "2": "466d5ffad3b02b59fa08448272bf434bed94ecfb115831877d4ec40d444bf9ed",
           "3": "d8a3567158194391254d15880dca87613065254693e286609b85be6a73c2da6c",
-          "4": "ee45e6631141d253009924e90ac53423d5108dc867bc40030814b28a74a87cc1"
+          "4": "ee45e6631141d253009924e90ac53423d5108dc867bc40030814b28a74a87cc1",
+          "5": "e166b8b4ddf53e5b12af1eec5523ad578987fd6e569f15665a7eb30f6b13830d"
         }
       },
       "notes": {
         "1": "initial kit extraction (yaelfiner shared/, angel, glopus)",
         "2": "InstallBanner: ondismiss callback, for chaining the next onboarding step",
         "3": "InstallBanner drops in from the top, under the top bar, instead of wiping in from the side above the bottom (the bottom of most apps is taken); bindable visible so the notifications ask waits for it (found on timelog)",
-        "4": "lib/installed.ts remembers on the device that the app is installed (accepted, appinstalled, standalone; forgotten when the browser offers the install again), so a tab knows the next step belongs to the installed app; InstallBanner records an accepted install at once (timelog)"
+        "4": "lib/installed.ts remembers on the device that the app is installed (accepted, appinstalled, standalone; forgotten when the browser offers the install again), so a tab knows the next step belongs to the installed app; InstallBanner records an accepted install at once (timelog)",
+        "5": "'Install the app' (was 'Tap here...'); desktop Chromium prompts on click, a desktop browser with no prompt gets no banner; hover under (hover: hover)"
       },
-      "version": 4
+      "version": 5
     },
     "landing": {
       "current_files": [
@@ -473,7 +487,8 @@
           "3": "ac21c0349e2ed2dabb32aa53160ed218a8a2195df2c152c21da4fe082ee8cc58",
           "4": "ac21c0349e2ed2dabb32aa53160ed218a8a2195df2c152c21da4fe082ee8cc58",
           "5": "ac21c0349e2ed2dabb32aa53160ed218a8a2195df2c152c21da4fe082ee8cc58",
-          "6": "ac21c0349e2ed2dabb32aa53160ed218a8a2195df2c152c21da4fe082ee8cc58"
+          "6": "ac21c0349e2ed2dabb32aa53160ed218a8a2195df2c152c21da4fe082ee8cc58",
+          "7": "ac21c0349e2ed2dabb32aa53160ed218a8a2195df2c152c21da4fe082ee8cc58"
         },
         "functions/push-routes.ts": {
           "1": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600",
@@ -481,7 +496,8 @@
           "3": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600",
           "4": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600",
           "5": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600",
-          "6": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600"
+          "6": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600",
+          "7": "0ba3550e755b0e57b8384b86d2ada672e0415ec9b47b2f7be65df724339c1600"
         },
         "functions/web-push.ts": {
           "1": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825",
@@ -489,7 +505,8 @@
           "3": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825",
           "4": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825",
           "5": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825",
-          "6": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825"
+          "6": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825",
+          "7": "60477adb1b2b7b976ac65a84d9d87c68729ee364f098686f19bcb4bac6438825"
         },
         "lib/push.ts": {
           "1": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0",
@@ -497,7 +514,8 @@
           "3": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0",
           "4": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0",
           "5": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0",
-          "6": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0"
+          "6": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0",
+          "7": "b63ce91091259618498bdc6b2dcdc87e77cd25cb262adf819f5e9ef8a0ab1ac0"
         },
         "public/push-sw.js": {
           "1": "5e8a4ba2380383ab19ffe79dc49adc9c1bb7037a867dc529a7c908743f32e9d0",
@@ -505,7 +523,8 @@
           "3": "5e27c280cc381a5a572f891b3926fb596612d385699e7d69fa9721de12e7a803",
           "4": "be21f455b2f5deb24cb7cdd77e3e4c5ca23a90562818c18d8e2ed714dbb3ec6a",
           "5": "be21f455b2f5deb24cb7cdd77e3e4c5ca23a90562818c18d8e2ed714dbb3ec6a",
-          "6": "be21f455b2f5deb24cb7cdd77e3e4c5ca23a90562818c18d8e2ed714dbb3ec6a"
+          "6": "be21f455b2f5deb24cb7cdd77e3e4c5ca23a90562818c18d8e2ed714dbb3ec6a",
+          "7": "be21f455b2f5deb24cb7cdd77e3e4c5ca23a90562818c18d8e2ed714dbb3ec6a"
         },
         "scripts/vapid.mjs": {
           "1": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7",
@@ -513,7 +532,8 @@
           "3": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7",
           "4": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7",
           "5": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7",
-          "6": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7"
+          "6": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7",
+          "7": "8f2fef416c6d78e9e60062b9b62f95dfb50f52036f20adc1894b18f906da52b7"
         },
         "test/web-push.test.ts": {
           "1": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c",
@@ -521,11 +541,13 @@
           "3": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c",
           "4": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c",
           "5": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c",
-          "6": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c"
+          "6": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c",
+          "7": "71cde17d2f7d23c4778d23aa12c4dcc872eb9a18b8a742a006e7910c49fa317c"
         },
         "ui/PushBanner.svelte": {
           "5": "d6c1d8391593e7145867f481f9dde2a534d560ca7c987357501f73073d5207f9",
-          "6": "b384f036044f2eafc3001aa45dc9e0c3e34231968b63ff85c9256b71561247bf"
+          "6": "b384f036044f2eafc3001aa45dc9e0c3e34231968b63ff85c9256b71561247bf",
+          "7": "2d388fcda19def89c76ab8bcd59d4e696fddf8f7f74b5c09807dbb7ada56cbf8"
         }
       },
       "notes": {
@@ -534,9 +556,10 @@
         "3": "push-sw.js: no notification icon. Android shows the app icon on the left anyway; icon added a second one on the right and cost the message its room (found on Stack's reminders, Samsung).",
         "4": "push-sw.js: icon back. Without it Chrome draws a grey letter in the same spot on the right, so dropping it (v3) gained no room.",
         "5": "PushBanner: the notifications ask, the install card's twin from the top; after engagement, only while push is off here, one ask at a time, dismissed comes back once a week later (timelog)",
-        "6": "PushBanner waits for the installed app instead of asking in the browser tab the install started from: try, install, use, then notifications (timelog)"
+        "6": "PushBanner waits for the installed app instead of asking in the browser tab the install started from: try, install, use, then notifications (timelog)",
+        "7": "hover styles under (hover: hover), so taps don't leave them stuck on phones"
       },
-      "version": 6
+      "version": 7
     },
     "remote-log": {
       "current_files": [
@@ -624,25 +647,29 @@
         "css/settings.css": {
           "1": "6bdf538e69791ef07699118246601d7a62c3d880481ca221f5a9260aa23aca2a",
           "2": "6bdf538e69791ef07699118246601d7a62c3d880481ca221f5a9260aa23aca2a",
-          "3": "6bdf538e69791ef07699118246601d7a62c3d880481ca221f5a9260aa23aca2a"
+          "3": "6bdf538e69791ef07699118246601d7a62c3d880481ca221f5a9260aa23aca2a",
+          "4": "bdb05f3cdecae20bdb4b661f2cce6a343e4cdd6751fbfc7483c51aece6522533"
         },
         "ui/SettingsPage.svelte": {
           "1": "12bc20a2af6ef87e09b2e6d1513e2543bf1d0fff406018ea5cbac04a73721331",
           "2": "12bc20a2af6ef87e09b2e6d1513e2543bf1d0fff406018ea5cbac04a73721331",
-          "3": "4828471328851b5d88f10e18e925675d9ee659664d786c8e5a0cc861397897c0"
+          "3": "4828471328851b5d88f10e18e925675d9ee659664d786c8e5a0cc861397897c0",
+          "4": "f0ca2940739acbc20910eb280bca3daba9de4f10162ffbc4f241dba8f66dccaa"
         },
         "ui/SettingsRow.svelte": {
           "1": "bfd8238a83f5bac6a23a0f3269f8630cc58a45ac6784e9ffdde809138c124614",
           "2": "bfd8238a83f5bac6a23a0f3269f8630cc58a45ac6784e9ffdde809138c124614",
-          "3": "bfd8238a83f5bac6a23a0f3269f8630cc58a45ac6784e9ffdde809138c124614"
+          "3": "bfd8238a83f5bac6a23a0f3269f8630cc58a45ac6784e9ffdde809138c124614",
+          "4": "bfd8238a83f5bac6a23a0f3269f8630cc58a45ac6784e9ffdde809138c124614"
         }
       },
       "notes": {
         "1": "new: SettingsPage frame, SettingsRow, settings.css - flat first, multi-pane index of sub-pages when it grows (from Angel)",
         "2": "point at the confirm item",
-        "3": "SettingsPage draws no title or back link unless standalone: the kit's TopBar carries both at every width, and v2 said every page's title twice on desktop"
+        "3": "SettingsPage draws no title or back link unless standalone: the kit's TopBar carries both at every width, and v2 said every page's title twice on desktop",
+        "4": "hover styles under (hover: hover), so taps don't leave them stuck on phones"
       },
-      "version": 3
+      "version": 4
     },
     "share": {
       "current_files": [
@@ -682,6 +709,7 @@
           "13": "f5179618a8178cf02680f057b5363667565bfe19c75fc133e86c70f65a2593f1",
           "14": "f5179618a8178cf02680f057b5363667565bfe19c75fc133e86c70f65a2593f1",
           "15": "f5179618a8178cf02680f057b5363667565bfe19c75fc133e86c70f65a2593f1",
+          "16": "f5179618a8178cf02680f057b5363667565bfe19c75fc133e86c70f65a2593f1",
           "2": "c9b9310583dfc069362af90f13fabb524f2ebe6868c1b9a8940b748fb5e314cd",
           "3": "c9b9310583dfc069362af90f13fabb524f2ebe6868c1b9a8940b748fb5e314cd",
           "4": "c9b9310583dfc069362af90f13fabb524f2ebe6868c1b9a8940b748fb5e314cd",
@@ -699,6 +727,7 @@
           "13": "1372fb121bbdf02a7361ef410843f384fd76c45e94b328826ce0b03308d8c4fb",
           "14": "1372fb121bbdf02a7361ef410843f384fd76c45e94b328826ce0b03308d8c4fb",
           "15": "1372fb121bbdf02a7361ef410843f384fd76c45e94b328826ce0b03308d8c4fb",
+          "16": "1372fb121bbdf02a7361ef410843f384fd76c45e94b328826ce0b03308d8c4fb",
           "2": "0c6dad3b6ab82b5778135f467321411d6ba7c9b699b3601df1cb5929b2059cab",
           "3": "0c6dad3b6ab82b5778135f467321411d6ba7c9b699b3601df1cb5929b2059cab",
           "4": "0c6dad3b6ab82b5778135f467321411d6ba7c9b699b3601df1cb5929b2059cab",
@@ -716,6 +745,7 @@
           "13": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
           "14": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
           "15": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
+          "16": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
           "2": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
           "3": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
           "4": "bacaab7bcef5c8d2751f0c8c078b3423256c5395bb230ceb2ce6ce401a439387",
@@ -733,6 +763,7 @@
           "13": "6b1bdc5319e443c00f26fd1a72b5efdfce6f6a00335ea754ffe1f229e258c77d",
           "14": "24f7cea77044a937a98a371ad968a954a3eba9060b9923bf6957738c11f2559a",
           "15": "24f7cea77044a937a98a371ad968a954a3eba9060b9923bf6957738c11f2559a",
+          "16": "4468985502862fe73b33cd3ee090f94a0a701fba5b4dde64f2689555c0a9814f",
           "2": "3f09089ffd8058fa6619e63225c6dc69c61dff271237d4c96e7c495f56817b0c",
           "3": "3f09089ffd8058fa6619e63225c6dc69c61dff271237d4c96e7c495f56817b0c",
           "4": "3f09089ffd8058fa6619e63225c6dc69c61dff271237d4c96e7c495f56817b0c",
@@ -750,6 +781,7 @@
           "13": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
           "14": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
           "15": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
+          "16": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
           "2": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
           "3": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
           "4": "80eeddca1a2004669bbc71afc451ff6e0c100737ec33d5c4ababafa372b060cd",
@@ -767,6 +799,7 @@
           "13": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
           "14": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
           "15": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
+          "16": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
           "2": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
           "3": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
           "4": "813c5122fc839dc64ceab86821eea52a670fa979a69f0c6f4909a3326cc8a01b",
@@ -784,6 +817,7 @@
           "13": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
           "14": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
           "15": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
+          "16": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
           "2": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
           "3": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
           "4": "e77c2e676bb9f059fd9687e052c6cb3a901faeb01f1cde41e2b8a1e72fc4b5b0",
@@ -798,7 +832,8 @@
           "12": "cdcfd4ff6759a8a2ffcc5bc9b42dcb1099dd24273785cebbe64a78313edcd30c",
           "13": "cdcfd4ff6759a8a2ffcc5bc9b42dcb1099dd24273785cebbe64a78313edcd30c",
           "14": "cdcfd4ff6759a8a2ffcc5bc9b42dcb1099dd24273785cebbe64a78313edcd30c",
-          "15": "cdcfd4ff6759a8a2ffcc5bc9b42dcb1099dd24273785cebbe64a78313edcd30c"
+          "15": "cdcfd4ff6759a8a2ffcc5bc9b42dcb1099dd24273785cebbe64a78313edcd30c",
+          "16": "99100e74ebce378f23bb24ee2d1e9ab562634280463cfa18d2a0ffac69b5ad29"
         },
         "ui/Btn.svelte": {
           "1": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
@@ -808,6 +843,7 @@
           "13": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
           "14": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
           "15": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
+          "16": "f5b197c1aa2f378e94f95a1a37283e21c7532272200a6af7cb0c78df53ba8140",
           "2": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
           "3": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
           "4": "4ad4ce1f3e9143ffdb8b632df650408e7c2db72d33efcc898a9675538482c869",
@@ -825,6 +861,7 @@
           "13": "f987e31d4229e065fe8abe6852427decbaca99d9139d198fe792782473caf4d4",
           "14": "f987e31d4229e065fe8abe6852427decbaca99d9139d198fe792782473caf4d4",
           "15": "f987e31d4229e065fe8abe6852427decbaca99d9139d198fe792782473caf4d4",
+          "16": "971643fa4f25b577cd659b41ca2d1061208eac90d2d5e48b532649c1b6795d92",
           "2": "f9b049bb849ac1bf94edd58728c09cdc5ce19b229b7ef74a90b742689832acf1",
           "3": "f9b049bb849ac1bf94edd58728c09cdc5ce19b229b7ef74a90b742689832acf1",
           "4": "772087067bb78e6a188ea9d247dd4d45b0fe8ada8928d070ec039d3c496acaac",
@@ -842,6 +879,7 @@
           "13": "1304a8f41fd850d865fce6ddffdd0e4143626d70f53299087c2bd1943518a7ad",
           "14": "1304a8f41fd850d865fce6ddffdd0e4143626d70f53299087c2bd1943518a7ad",
           "15": "1304a8f41fd850d865fce6ddffdd0e4143626d70f53299087c2bd1943518a7ad",
+          "16": "e9ae3ee0bdf418fb4c2bc689dbfe028788fbe39e6df22c1c320401cf71672cd9",
           "2": "2ba76b7f7bfa120d15a1485716eeb44e99a6c518d67d66cbe34dc3f14bec85e1",
           "3": "704afd57aafe232782daea65a945378e771e5237c1dd17fd7775748523a8d8c6",
           "4": "704afd57aafe232782daea65a945378e771e5237c1dd17fd7775748523a8d8c6",
@@ -859,6 +897,7 @@
           "13": "2c1463296bebc95ecd82e1eb23673577e66821b6fcd88f02ee80d0e70bebe541",
           "14": "2c1463296bebc95ecd82e1eb23673577e66821b6fcd88f02ee80d0e70bebe541",
           "15": "34eb4045545a78d6a68a33c7865c4c4db05ca6115780e1cebe4e994526a26ce1",
+          "16": "34eb4045545a78d6a68a33c7865c4c4db05ca6115780e1cebe4e994526a26ce1",
           "2": "6e4042c5df56dec74e9f20b14fde37024bb28df155bf33fba00451cabfddcf64",
           "3": "6e4042c5df56dec74e9f20b14fde37024bb28df155bf33fba00451cabfddcf64",
           "4": "6e4042c5df56dec74e9f20b14fde37024bb28df155bf33fba00451cabfddcf64",
@@ -877,6 +916,7 @@
         "13": "No theme_color in the vite.config manifest: an installed Android app paints its navigation bar with it, one colour for both themes; without it the bar follows the phone (verified on Samsung, Emotion Stack, Oct 2026).",
         "14": "Drawer footer order: light/dark, settings gear, reload icon, then the version last. The controls people use come first; the version closes the row right after the reload that fixes a wrong one.",
         "15": "theme_color is back in the vite.config manifest, as the dark surface. Leaving it out (shell v13) made Chrome install a Chrome-badged shortcut instead of the app; the nav bar following the phone was a symptom of that, not a fix.",
+        "16": "Drawer inert when off screen, reachable when permanent on desktop (was aria-hidden + tabindex -1); host stops passing tabindex; hover styles under (hover: hover)",
         "2": "svelte.config.js: no preprocessor",
         "3": "TopBar trailing action (snippet + label + handler)",
         "4": "Drawer groups (titled sections) and count badges",
@@ -886,7 +926,7 @@
         "8": "base.css: color-scheme light in :root; apps with dark mode flip it in .dark so native controls (time picker icon) follow",
         "9": "#app pinned with position: fixed; inset: 0 instead of 100dvh (installed Android PWAs report 100dvh 56px taller than the screen); interactive-widget=resizes-content in index.html"
       },
-      "version": 15
+      "version": 16
     },
     "theme": {
       "current_files": [
@@ -899,30 +939,37 @@
       ],
       "files": {
         "lib/accent.ts": {
-          "2": "88b56820d0b3a6aa20380c57fe7369f370638446bd748ef37078ec128f44306d"
+          "2": "88b56820d0b3a6aa20380c57fe7369f370638446bd748ef37078ec128f44306d",
+          "3": "88b56820d0b3a6aa20380c57fe7369f370638446bd748ef37078ec128f44306d"
         },
         "lib/appearance.svelte.ts": {
-          "2": "adf4ba9a31a9350ef8ee91146f93b9cc6998eb5038a93cb24bdeb2e78d16b538"
+          "2": "adf4ba9a31a9350ef8ee91146f93b9cc6998eb5038a93cb24bdeb2e78d16b538",
+          "3": "adf4ba9a31a9350ef8ee91146f93b9cc6998eb5038a93cb24bdeb2e78d16b538"
         },
         "lib/appicon.ts": {
-          "2": "12b9d076ecde3f3b923caaf7f117fa06f0434636633020f7e1a742a1ea96c61b"
+          "2": "12b9d076ecde3f3b923caaf7f117fa06f0434636633020f7e1a742a1ea96c61b",
+          "3": "12b9d076ecde3f3b923caaf7f117fa06f0434636633020f7e1a742a1ea96c61b"
         },
         "lib/theme.ts": {
           "1": "027d1a2f2a17c5849b2d1c18ed3a209895c677055f000e2f4eaf02463aa3df6e",
-          "2": "027d1a2f2a17c5849b2d1c18ed3a209895c677055f000e2f4eaf02463aa3df6e"
+          "2": "027d1a2f2a17c5849b2d1c18ed3a209895c677055f000e2f4eaf02463aa3df6e",
+          "3": "027d1a2f2a17c5849b2d1c18ed3a209895c677055f000e2f4eaf02463aa3df6e"
         },
         "ui/AccentPicker.svelte": {
-          "2": "39850c8e818cb102a4f5aa68bee7374a3dff2294d68587d584ad053ecd7e3c20"
+          "2": "39850c8e818cb102a4f5aa68bee7374a3dff2294d68587d584ad053ecd7e3c20",
+          "3": "39850c8e818cb102a4f5aa68bee7374a3dff2294d68587d584ad053ecd7e3c20"
         },
         "ui/AppearancePicker.svelte": {
-          "2": "33ac2abef4c3e9af9f2edfebb0efc6cc98edbe3b38fc55fd3ba232ef46061830"
+          "2": "33ac2abef4c3e9af9f2edfebb0efc6cc98edbe3b38fc55fd3ba232ef46061830",
+          "3": "d4a38169cd57d7100b773c8cab7afdfffff971a2aa467b9563a8c242a6638aae"
         }
       },
       "notes": {
         "1": "initial kit extraction (yaelfiner shared/, angel, glopus)",
-        "2": "v2 upgrade (optional): appearance mode rune, accent presets + custom picker, runtime app icon and manifest in the accent (from Angel)"
+        "2": "v2 upgrade (optional): appearance mode rune, accent presets + custom picker, runtime app icon and manifest in the accent (from Angel)",
+        "3": "hover styles under (hover: hover), so taps don't leave them stuck on phones"
       },
-      "version": 2
+      "version": 3
     },
     "toast": {
       "current_files": [
@@ -957,7 +1004,8 @@
           "4": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
           "5": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
           "6": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
-          "7": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02"
+          "7": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
+          "8": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02"
         },
         "public/reset.html": {
           "1": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
@@ -966,7 +1014,8 @@
           "4": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
           "5": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
           "6": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
-          "7": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78"
+          "7": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
+          "8": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78"
         },
         "src/build.d.ts": {
           "1": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
@@ -975,7 +1024,8 @@
           "4": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
           "5": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
           "6": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
-          "7": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23"
+          "7": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
+          "8": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23"
         },
         "ui/ResetButton.svelte": {
           "1": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
@@ -984,7 +1034,8 @@
           "4": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
           "5": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
           "6": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
-          "7": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b"
+          "7": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
+          "8": "665fccf1c79f91e441bf6dceb8de4e539748aa8725bbd3f4f49256c9d39feb6f"
         }
       },
       "notes": {
@@ -994,9 +1045,10 @@
         "4": "pwa-build: manifest literal types",
         "5": "navigate fallback leaves /oauth/, /mcp and /.well-known/ to the server (an agent's OAuth link opened the cached app); README: reset() ends Android push subscriptions",
         "6": "pwaOptions keeps theme_color out of the manifest unless the app sets one (explicit undefined, since vite-plugin-pwa otherwise fills in its own green), so Android's navigation bar follows the phone's light/dark instead of one fixed colour.",
-        "7": "pwaOptions no longer forces theme_color out of the manifest; the app sets it (the dark surface). Without it Chrome installs a badged shortcut, not a WebAPK."
+        "7": "pwaOptions no longer forces theme_color out of the manifest; the app sets it (the dark surface). Without it Chrome installs a badged shortcut, not a WebAPK.",
+        "8": "ResetButton: 'Update now' (was 'Tap to update'); hover under (hover: hover)"
       },
-      "version": 7
+      "version": 8
     },
     "upload": {
       "current_files": [

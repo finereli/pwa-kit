@@ -1,4 +1,4 @@
-<!-- pwa-kit: updates/ui/ResetButton.svelte v7 -->
+<!-- pwa-kit: updates/ui/ResetButton.svelte v8 -->
 <script lang="ts">
   // The drawer's reload control, drawn as the Material "autorenew" glyph.
   // Two jobs, one icon: normally it is the manual escape hatch (forget the
@@ -6,11 +6,12 @@
   // already installed and waiting for a quiet moment it lights up in the
   // accent colour and a tap simply reloads into it (updates.apply()). It
   // spins while a reset runs so the tap visibly did something.
-  // Seams: the two labels (updateLabel is an imperative - "tap to update";
-  // resetLabel names the action - "reload").
+  // Seams: the two labels (updateLabel says a new version is a click or a
+  // tap away - "update now", not "tap to update", which is wrong with a
+  // mouse; resetLabel names the action - "reload").
   import { updates } from '../lib/updates.svelte'
 
-  let { tabindex = 0, updateLabel = 'Tap to update', resetLabel = 'Reload' }: { tabindex?: number; updateLabel?: string; resetLabel?: string } = $props()
+  let { tabindex = 0, updateLabel = 'Update now', resetLabel = 'Reload' }: { tabindex?: number; updateLabel?: string; resetLabel?: string } = $props()
   const label = $derived(updates.available ? updateLabel : resetLabel)
 </script>
 
@@ -44,9 +45,9 @@
     vertical-align: middle;
     transition: color 0.15s, opacity 0.15s;
   }
-  .reset-btn:hover { color: var(--accent-deep, var(--accent)); opacity: 1; }
+  @media (hover: hover) { .reset-btn:hover { color: var(--accent-deep, var(--accent)); opacity: 1; } }
   .pending { color: var(--accent); opacity: 1; }
-  .pending:hover { color: var(--accent-deep, var(--accent)); }
+  @media (hover: hover) { .pending:hover { color: var(--accent-deep, var(--accent)); } }
   .busy svg { animation: spin 0.9s linear infinite; }
   @keyframes spin {
     to { transform: rotate(360deg); }

@@ -145,5 +145,5 @@
     opacity: 0.55;
     transition: opacity 0.15s;
   }
-  .close:hover { opacity: 1; }
+  @media (hover: hover) { .close:hover { opacity: 1; } }
 </style>

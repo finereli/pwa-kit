@@ -1,4 +1,4 @@
-<!-- pwa-kit: settings/ui/SettingsPage.svelte v3 -->
+<!-- pwa-kit: settings/ui/SettingsPage.svelte v4 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   import '../css/settings.css'
@@ -34,7 +34,7 @@
     color: var(--text-secondary);
     text-decoration: none;
   }
-  .up:hover { color: var(--text-primary); }
+  @media (hover: hover) { .up:hover { color: var(--text-primary); } }
   @media (min-width: 768px) {
     .up { display: inline-flex; }
   }

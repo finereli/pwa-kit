@@ -1,4 +1,4 @@
-/* pwa-kit: settings/css/settings.css v3 */
+/* pwa-kit: settings/css/settings.css v4 */
 /* Shared by every settings page. Global on purpose, scoped under .settings so
    it can't leak into other views. The .rows block is the multi-pane index;
    the rest serves flat and sub-pages alike. */
@@ -45,7 +45,7 @@
   text-decoration: none;
   display: inline-block;
 }
-.settings .apply-btn:hover:not(:disabled) { background: var(--accent); }
+@media (hover: hover) { .settings .apply-btn:hover:not(:disabled) { background: var(--accent); } }
 .settings .apply-btn:disabled { opacity: 0.45; }
 .settings .danger-btn, .settings .quiet-btn {
   padding: 9px 16px;
@@ -54,11 +54,11 @@
   color: var(--danger);
   font-size: 0.85rem;
 }
-.settings .danger-btn:hover { background: #ef444422; }
+@media (hover: hover) { .settings .danger-btn:hover { background: #ef444422; } }
 .settings .danger-btn.solid { background: var(--danger); color: #fff; }
 .settings .danger-btn:disabled, .settings .quiet-btn:disabled { opacity: 0.6; }
 .settings .quiet-btn { border-color: var(--text-secondary); color: var(--text-secondary); }
-.settings .quiet-btn:hover { background: var(--bg-hover); }
+@media (hover: hover) { .settings .quiet-btn:hover { background: var(--bg-hover); } }
 .settings .quiet-btn.neutral { border-color: var(--border); color: var(--text-primary); }
 
 /* A list of tappable rows, phone-settings style. */
@@ -76,7 +76,7 @@
   color: var(--text-primary);
   text-decoration: none;
 }
-.settings .rows a:hover { background: var(--bg-hover); border-radius: 10px; }
+@media (hover: hover) { .settings .rows a:hover { background: var(--bg-hover); border-radius: 10px; } }
 .settings .rows .row-text { flex: 1; min-width: 0; }
 .settings .rows .row-title { display: flex; align-items: center; gap: 8px; font-size: 0.95rem; }
 .settings .rows .row-sub {

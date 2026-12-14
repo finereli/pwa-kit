@@ -17,7 +17,7 @@ The app skeleton: tokens + reset, top bar, drawer/sidebar, button, `index.html`,
 - `#app { position: fixed; inset: 0 }`, body `overflow: hidden`, one scroller per view: the app is exactly the visible area, above Android's navigation bar, and the keyboard (`interactive-widget=resizes-content`) shrinks it instead of covering it. No viewport units: installed Android PWAs report `100dvh` taller than the screen they show.
 - Viewport `viewport-fit=cover, maximum-scale=1.0, user-scalable=no`: an app, not a page (a chosen trade-off).
 - TopBar: 44px leading button, trailing spacer so the title centres, `--safe-top` padding, chevron flips under `[dir='ltr']`.
-- Drawer: `min(78vw, 300px)`, slides from the start edge in either direction, permanent sidebar ≥768px with `.shell { margin-inline-start }`, Escape closes, host closes on navigation.
+- Drawer: `min(78vw, 300px)`, slides from the start edge in either direction, permanent sidebar ≥768px with `.shell { margin-inline-start }`, Escape closes, host closes on navigation. `inert` whenever it's off screen, so the footer snippet's controls need no tabindex from the host (the permanent sidebar used to be aria-hidden and out of the tab order). Hover styles sit in `@media (hover: hover)`, so a tapped button doesn't keep its hover colour on a phone.
 - Components reference only the token names in `base.css`; re-skinning is redefining values.
 - `beforeinstallprompt` captured inline in `index.html`.
 - `npm run build` runs `svelte-check` first: the type check is part of the build.
@@ -28,4 +28,4 @@ Token values in `:root`; TopBar/Drawer labels; Drawer `brand`/`footer` snippets;
 
 ## Verify
 
-iPhone with a notch: top bar padded, nothing under the home indicator. Android with 3-button navigation, installed: the bottom of the app sits fully above the buttons. Keyboard open (Android): layout resizes, the bottom bar sits on the keyboard, no page scroll. Desktop ≥768: sidebar permanent, no scrim, hamburger hidden. Escape and the back button both close the drawer. `npm run check` clean.
+iPhone with a notch: top bar padded, nothing under the home indicator. Android with 3-button navigation, installed: the bottom of the app sits fully above the buttons. Keyboard open (Android): layout resizes, the bottom bar sits on the keyboard, no page scroll. Desktop ≥768: sidebar permanent, no scrim, hamburger hidden, Tab reaches its entries and footer. Phone, drawer closed: Tab never lands in it. Escape and the back button both close the drawer. `npm run check` clean.

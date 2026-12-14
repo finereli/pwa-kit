@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/ui/Btn.svelte v15 -->
+<!-- pwa-kit: shell/ui/Btn.svelte v16 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   // The button. Variants: primary (solid accent), outline, ghost, danger,
@@ -47,17 +47,17 @@
   .btn.lg { padding: 12px 24px; font-size: 0.9rem; }
 
   .btn.primary { background: var(--accent); color: #fff; }
-  .btn.primary:hover { background: var(--accent-deep); }
+  @media (hover: hover) { .btn.primary:hover { background: var(--accent-deep); } }
 
   .btn.outline { border: 1px solid var(--border); color: var(--text-secondary); background: none; }
-  .btn.outline:hover { background: var(--bg-hover); color: var(--text-primary); }
+  @media (hover: hover) { .btn.outline:hover { background: var(--bg-hover); color: var(--text-primary); } }
 
   .btn.ghost { color: var(--text-secondary); background: none; }
-  .btn.ghost:hover { background: var(--bg-hover); color: var(--text-primary); }
+  @media (hover: hover) { .btn.ghost:hover { background: var(--bg-hover); color: var(--text-primary); } }
 
   .btn.danger { background: var(--danger); color: #fff; }
-  .btn.danger:hover { background: var(--danger-deep, var(--danger)); }
+  @media (hover: hover) { .btn.danger:hover { background: var(--danger-deep, var(--danger)); } }
 
   .btn.danger-ghost { color: var(--text-secondary); background: none; }
-  .btn.danger-ghost:hover { color: var(--danger); }
+  @media (hover: hover) { .btn.danger-ghost:hover { color: var(--danger); } }
 </style>

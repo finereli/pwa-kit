@@ -1,4 +1,4 @@
-<!-- pwa-kit: auth/ui/Login.svelte v7 -->
+<!-- pwa-kit: auth/ui/Login.svelte v8 -->
 <script lang="ts">
   // Full-screen sign-in gate. Renders the app's mark, name and one Google
   // button; the spinner shows while GSI loads. Seams: props below, and the
@@ -89,7 +89,7 @@
     font-size: 0.95rem;
     transition: background 0.15s;
   }
-  .secondary-btn:hover { background: rgba(255, 255, 255, 0.1); }
+  @media (hover: hover) { .secondary-btn:hover { background: rgba(255, 255, 255, 0.1); } }
   .google-btn {
     display: flex;
     align-items: center;
@@ -104,7 +104,7 @@
     font-weight: 500;
     transition: box-shadow 0.15s;
   }
-  .google-btn:hover { box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2); }
+  @media (hover: hover) { .google-btn:hover { box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2); } }
   .loading {
     width: 24px;
     height: 24px;
