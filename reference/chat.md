@@ -50,6 +50,10 @@ The liveness hierarchy: the browser's `offline`/`online` events beat any heartbe
 
 **Stop during streaming.** If the user stops generation during the initial response, pop the message, delete it server-side, and restore the text to the textarea for editing.
 
+### The composer
+
+Use the kit's `save/ui/AutoTextarea.svelte` with `maxHeight` (about 160px on a phone): it grows with the text and scrolls inside only once the text outgrows the cap. A hand-rolled `height = scrollHeight` leaves out the border, so with border-box sizing the box comes out two pixels short and shows a scrollbar on a single line.
+
 ### Enter key behavior
 
 Detect mobile by the primary pointer: `matchMedia('(hover: none) and (pointer: coarse)').matches`. Not window width (a narrow desktop window still has a keyboard) and not `'ontouchstart' in window` (touchscreen laptops). Both broke Enter-to-send on Angel. An iPad with a trackpad may still report coarse; acceptable.

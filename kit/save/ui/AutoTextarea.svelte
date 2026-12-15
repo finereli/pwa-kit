@@ -1,9 +1,11 @@
-<!-- pwa-kit: save/ui/AutoTextarea.svelte v4 -->
+<!-- pwa-kit: save/ui/AutoTextarea.svelte v5 -->
 <script lang="ts">
   // Auto-growing textarea with debounced autosave. `onsave(value)` fires
   // `delay` ms after the last keystroke and on blur. The timer is nulled
   // after it fires - otherwise blur re-saved the same value a second time.
   // Pair with SaveTracker: onsave={(v) => tracker.run(() => api(...))}.
+  // maxHeight (px) caps the growth, for a chat composer: the box scrolls
+  // inside itself only once the text outgrows the cap, never before.
   let {
     value = $bindable(''),
     placeholder = '',
@@ -12,6 +14,7 @@
     onsave,
     delay = 800,
     autofocus = false,
+    maxHeight = 0,
     onblur: onBlurExternal,
     ...rest
   }: {
@@ -22,6 +25,7 @@
     onsave?: (value: string) => void
     delay?: number
     autofocus?: boolean
+    maxHeight?: number
     onblur?: (e: FocusEvent) => void
     [key: string]: unknown
   } = $props()
@@ -46,8 +50,14 @@
     const box = scroller(el)
     const top = box?.scrollTop ?? 0
     el.style.height = 'auto'
-    el.style.height = el.scrollHeight + (el.offsetHeight - el.clientHeight) + 'px'
-    el.scrollTop = 0
+    // scrollHeight leaves out the border, and with border-box sizing a box
+    // set to it is a couple of pixels short: a scrollbar on a single line.
+    const full = el.scrollHeight + (el.offsetHeight - el.clientHeight)
+    const over = maxHeight > 0 && full > maxHeight
+    el.style.height = (over ? maxHeight : full) + 'px'
+    el.style.overflowY = over ? 'auto' : 'hidden'
+    if (!over) el.scrollTop = 0
+    else if (el.selectionEnd === el.value.length) el.scrollTop = el.scrollHeight
     if (!box) return
     box.scrollTop = top
     if (document.activeElement === el && el.selectionEnd === el.value.length) {
