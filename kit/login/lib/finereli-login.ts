@@ -1,4 +1,4 @@
-// pwa-kit: login/lib/finereli-login.ts v1
+// pwa-kit: login/lib/finereli-login.ts v2
 // Sign in through login.finereli.com, the one Google sign-in for every app.
 // One instance per app (see account.example.svelte.ts):
 //
@@ -13,7 +13,8 @@
 // we can read its URL, take the code and close it. No postMessage, no opener
 // needed, and the page URL never changes, so deep links survive. When the
 // popup is blocked it falls back to a full redirect that returns to the
-// current URL.
+// current URL. In an installed app on Android there is no popup at all: see
+// androidStandalone below.
 
 export interface LoginUser { sub: string; email: string; name: string; picture: string }
 interface Saved { token: string; expiresAt: number; refreshedAt: number; user: LoginUser }
@@ -26,6 +27,16 @@ export interface FinereliLoginOptions {
 const POPUP_NAME = 'finereli-login'
 const PARAM = 'finereli_code'
 const REFRESH_AFTER = 86400_000
+const HASH_KEY = 'finereli-login.hash'
+
+// An installed app on Android (a WebAPK) captures every navigation into its
+// own scope. A popup opens as a Custom Tab, so when sign-in sends it home the
+// app grabs the navigation and the tab dies with ERR_FAILED: the code never
+// arrives. Inside the installed app, sign in by navigating the app's own
+// window instead; out-of-scope pages show under Chrome's small toolbar and
+// the return lands back in the app.
+const androidStandalone = () =>
+  /Android/i.test(navigator.userAgent) && matchMedia('(display-mode: standalone)').matches
 
 export class FinereliLogin {
   #key: string
@@ -63,6 +74,12 @@ export class FinereliLogin {
     if (code || error) {
       url.searchParams.delete(PARAM)
       url.searchParams.delete('finereli_error')
+      // A redirect sign-in returns to the root; put back the route it left from.
+      try {
+        const hash = sessionStorage.getItem(HASH_KEY)
+        sessionStorage.removeItem(HASH_KEY)
+        if (hash && !url.hash) url.hash = hash
+      } catch {}
       history.replaceState(history.state, '', url.toString())
     }
     if (code) await this.#redeem(code)
@@ -72,6 +89,11 @@ export class FinereliLogin {
   signIn({ chooseAccount = false } = {}): Promise<LoginUser | null> {
     const ret = `${location.origin}/`
     const start = this.#startUrl(ret, chooseAccount || this.#signedOut())
+    if (androidStandalone()) {
+      try { sessionStorage.setItem(HASH_KEY, location.hash) } catch {}
+      location.href = start
+      return new Promise(() => {})
+    }
     const w = 460, h = 600
     const popup = window.open(start, POPUP_NAME, `width=${w},height=${h},left=${(screen.width - w) / 2},top=${(screen.height - h) / 2}`)
     if (!popup) {

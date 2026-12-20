@@ -22,6 +22,7 @@ Pair with `api/`: `makeApi(login)` gives the bearer header and the 401 funnel. N
 ## Decisions baked in
 
 - Popup first, never losing the page: deep links (hash routes) survive. A blocked popup falls back to a full redirect back to the current URL; `handleRedirect()` at startup finishes it.
+- No popup inside an installed app on Android (standalone display mode). There the popup opens as a Custom Tab, and when the service sends it back to the app's origin the installed app (a WebAPK) captures the navigation into its scope: the tab dies with ERR_FAILED and the code never arrives. So the app's own window goes to the service instead, under Chrome's small out-of-scope toolbar, and comes back to the root; the hash route it left from is kept in sessionStorage and put back by `handleRedirect()`. Found on academy.finereli.com, Dec 20 2026; Slow Reader's companion hit the same capture on Dec 3.
 - The code rides in the query, not the fragment, because hash routers own the fragment. It is one-use and dies in 60s; `handleRedirect()` strips it with `replaceState`.
 - Inside the popup (`window.name === 'finereli-login'` with an opener) the app leaves the code for the opener. With no opener (some iOS standalone cases) the popup window finishes the sign-in itself.
 - Tokens are scoped by audience: the service mints one per app origin, and an app accepts only its own, so a token from one app is useless in every other.
@@ -43,5 +44,7 @@ A new domain outside `*.finereli.com` (an app on yaelfiner.com, say) is one entr
 - The app belongs to someone else (a client's app), or must show its own brand on Google's screen instead of "finereli.com".
 
 ## Verify
+
+Installed on Android: sign in from inside the installed app (not a tab) → no Custom Tab opens, Google shows under Chrome's toolbar, the app comes back signed in on the screen it left from.
 
 Local: `wrangler dev` (or vite with the API proxied) on localhost:5173, sign in, see the popup close and the user appear; the API answers 200 with the bearer and 401 without. Production: sign in on one app, then a second app signs in without seeing Google. Sign out, sign in again → Google's account chooser. Delete the token from localStorage → the next API call 401s and the UI offers sign-in. 100 Shots (finereli/100habits) is the reference app, including a Playwright two-device run with a stand-in login service (its worker takes `LOGIN_ISSUER`).

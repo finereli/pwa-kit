@@ -50,7 +50,7 @@ Every app must have a logout affordance that clears the credential and drops to 
 
 Kit: `login/`. Every app signs in through login.finereli.com (repo finereli/finereli-login), which holds the one Google OAuth client. **A new app does not get a Google Cloud project, an OAuth client or a secret.** An app on `*.finereli.com` works with no setup at all; another domain is one entry in that service's `ALLOWED_ORIGINS`. The app holds no keys.
 
-The app opens the service in a popup, gets a one-time code back on its own origin, and trades it for a 90-day ES256 token whose audience is the app's origin. Its Worker checks the token against the service's public key (`verifyLogin`) and keys data on `user.sub`, the Google account id. A second app in the same browser signs in without seeing Google. Tokens slide (refreshed daily while the app is used). Details and decisions: `kit/login/README.md`.
+The app opens the service in a popup (in an installed Android app, its own window instead, because the installed app captures the popup's return), gets a one-time code back on its own origin, and trades it for a 90-day ES256 token whose audience is the app's origin. Its Worker checks the token against the service's public key (`verifyLogin`) and keys data on `user.sub`, the Google account id. A second app in the same browser signs in without seeing Google. Tokens slide (refreshed daily while the app is used). Details and decisions: `kit/login/README.md`.
 
 Local dev needs no bypass: localhost is an allowed origin, so the real sign-in works there, and the Worker's `audience` lists `http://localhost:5173` beside production.
 

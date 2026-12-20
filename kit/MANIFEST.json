@@ -358,19 +358,23 @@
       ],
       "files": {
         "functions/verify-login.ts": {
-          "1": "9420613950e859445038e66e3a76c1c37bf266e0f77df800a7d2386144c4990e"
+          "1": "9420613950e859445038e66e3a76c1c37bf266e0f77df800a7d2386144c4990e",
+          "2": "9420613950e859445038e66e3a76c1c37bf266e0f77df800a7d2386144c4990e"
         },
         "lib/account.example.svelte.ts": {
-          "1": "ff3e14bdf19b6681a7b4a1491543d92703d915f440718c497d7319bdc98d4845"
+          "1": "ff3e14bdf19b6681a7b4a1491543d92703d915f440718c497d7319bdc98d4845",
+          "2": "ff3e14bdf19b6681a7b4a1491543d92703d915f440718c497d7319bdc98d4845"
         },
         "lib/finereli-login.ts": {
-          "1": "3451e18dcd18282eff1854797af05355d87b2c459606e7eff3dee84c6777d4be"
+          "1": "3451e18dcd18282eff1854797af05355d87b2c459606e7eff3dee84c6777d4be",
+          "2": "2518daf38242d6aa0b6543ec0e1bf43798e469559e2141c40eb2bde2e0e7dedb"
         }
       },
       "notes": {
-        "1": "finereli login client: popup sign-in via login.finereli.com, Worker-side verifier, account example"
+        "1": "finereli login client: popup sign-in via login.finereli.com, Worker-side verifier, account example",
+        "2": "Inside an installed Android app, sign in by redirecting the app's own window, not a popup: the popup is a Custom Tab, the app captures its return, and it fails with ERR_FAILED. The hash route survives through sessionStorage. From academy"
       },
-      "version": 1
+      "version": 2
     },
     "mcp": {
       "current_files": [
