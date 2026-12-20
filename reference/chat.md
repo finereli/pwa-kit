@@ -82,3 +82,8 @@ Wire format: wrap attached content in pseudo-XML tags (`<attached-file name="...
 ### Updates in a chat app
 
 Same flow as every app (updates.md): `updates.init({ canReload: () => !anyStreaming })`. No build-hash polling; the service worker is the signal.
+
+### An agent that knows its app
+
+When the app has an agent in it (a tutor, a companion), people ask it about the app: where a setting is, how to start over, what it costs. An agent that doesn't know answers from its training or from a prompt written months ago, and sends people to buttons that moved. Give it the app's guide as a tool it reads on demand (kit `guide`): one Markdown file, written for the agent in the words of what the user sees, kept current in the same commit as any change to the screens. The agent says where to do things; it doesn't do them. Acting in the app is a later step: tools that do one thing each, each confirmed by the user before it runs.
+

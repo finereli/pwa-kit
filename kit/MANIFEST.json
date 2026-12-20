@@ -172,6 +172,24 @@
       },
       "version": 1
     },
+    "guide": {
+      "current_files": [
+        "functions/guide.ts",
+        "guide.example.md"
+      ],
+      "files": {
+        "functions/guide.ts": {
+          "1": "9ca054f3a2c77646f007be9a0719756b2a6cf501f4e66a6a1421945a4cc40b0e"
+        },
+        "guide.example.md": {
+          "1": "2f8e066ccc2cce95c8e6293aa5351ac20bf37616902756d81e8f3cd666d1fdd0"
+        }
+      },
+      "notes": {
+        "1": "The app's guide for its embedded agent: an app_guide tool, the note for its instructions, and a hidden line that records the lookup, from Mundo"
+      },
+      "version": 1
+    },
     "icons": {
       "current_files": [
         "scripts/icons.py",
