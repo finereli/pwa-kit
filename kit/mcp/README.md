@@ -18,6 +18,7 @@ Origin: the Accountant (single owner, read-only tools) and Yara Reads (multi-acc
 | `ui/AgentsPanel.svelte` | `shared/ui/` - Settings > Agents: the address to give an agent, approved agents, disconnect |
 | `scripts/dev-login.mjs` | `scripts/` - a stand-in for login.finereli.com for local testing |
 | `scripts/mcp-flow-test.mjs` | `scripts/` - walks the whole flow against a dev server |
+| `functions/connect.ts` | `shared/functions/` (or `src/`) - how to add the server in each assistant (ChatGPT, Claude, Claude Code, Codex, Grok, Cursor, any other), as data with plain-text and HTML renderers. Copy it unchanged; the app passes its own name, key, endpoint and sign-in sentence |
 
 Not in the kit (write them per app): the tools, the consent sentence, which sign-ins are accepted, and the two settings endpoints.
 
@@ -47,6 +48,37 @@ A Worker (Yara Reads) does the same in its `fetch`: `const r = await mcpAuth.rou
 Settings endpoints (behind the app's own auth): `GET /api/agents` -> `mcpAuth.listClients(db, sub)`; `DELETE /api/agents/:id` ->
 `mcpAuth.revoke(db, id, sub)`. Render `AgentsPanel` inside a `SettingsPage` (it draws two plain settings sections, "Connect an agent" and "Connected", in settings.css's classes, with no heading of its own; it needs the `settings` and `confirm` items) with `address = location.origin + '/mcp'`; revoke optimistically, and re-fetch
 the list when the panel opens (an agent may have been connected since).
+
+## Telling people how to connect
+
+Every app with this item needs the same instructions: where in ChatGPT, Claude or Grok to add the server, what to name it, and what goes wrong. They go stale fast (in December 2026 OpenAI moved custom servers from Settings, Connectors to Plugins, and a user's assistant followed the old steps into the desktop app's Codex settings, where the server never signs in). So they live in one file, `connect.ts`, checked against each assistant's docs and copied into every app, and everything the app shows draws from it: a `/connect` page, `/connect.txt` for an assistant walking someone through it, llms.txt, the dashboard, landing page tabs, emails.
+
+```ts
+const APP: ConnectApp = {
+  name: 'Pyramid', key: 'pyramid', mcp: 'https://pyramid.finereli.com/mcp',
+  signIn: 'Sign in with Google, with the same account you use on this site.',
+};
+guides(APP, ['chatgpt', 'claude'])      // every guide, the one they're moving to first
+guide(APP, 'chatgpt')                   // one guide, filled in
+guideText(g)                            // for an email
+guideHtml(g, APP, { brief: true })      // for a tab or a card: just the steps
+connectText(APP, intro)                 // /connect.txt
+```
+
+What stays in the app: the page around the guides, the sentence that comes first (what to set up before connecting), and how to check it worked, which is usually a tool to call (WhatsApp MCP: `link_status`), because an assistant's "connected" badge doesn't mean the tools loaded.
+
+Guide ids are stable and used in links: `chatgpt`, `claude`, `claude-code`, `codex`, `grok`, `cursor`, `other`. Use them for "moving from" and "moving to" (Pyramid's switching guides link to `/import?from=claude&to=chatgpt`). There's no Gemini guide yet: its consumer app's support for custom remote servers wasn't checked.
+
+### Keeping the connect guides current
+
+Check them once a month, and whenever someone reports they can't connect. Do it in the kit, then bump the item so the apps pick it up.
+
+1. Read each guide's `sources` as raw pages, not through a summarizing fetch, which can drop or reword the exact menu labels. `curl` with a browser user agent works for help.openai.com, developers.openai.com, support.claude.com and docs.grok.com. Strip the HTML and read the article text.
+2. Compare the steps, menu labels, plan limits and warnings with the docs. Search for recent reports too (the OpenAI developer forum, Reddit), since the docs often lag behind the product.
+3. Fix what changed, and set `checked` to today on every guide you checked, even when nothing changed.
+4. Write the steps the way the writing skill says: from the reader's side, short and exact, in the assistant's own labels. When the docs say something that matters but isn't certain (OpenAI listing custom servers only for Business, Enterprise and Edu), say what the docs say and what people actually see, without guessing at the reason.
+
+WhatsApp MCP also keeps a funnel script (`scripts/agent-funnel.mjs`: registrations against sign-ins per kind of client, from OAUTH_KV) that shows when an assistant changed how it connects.
 
 ## Decisions baked in
 

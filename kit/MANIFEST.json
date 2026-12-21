@@ -390,6 +390,7 @@
     "mcp": {
       "current_files": [
         "db/mcp.sql",
+        "functions/connect.ts",
         "functions/mcp-auth.ts",
         "functions/mcp-server.ts",
         "scripts/dev-login.mjs",
@@ -399,34 +400,44 @@
       "files": {
         "db/mcp.sql": {
           "1": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab",
-          "2": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab"
+          "2": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab",
+          "3": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab"
+        },
+        "functions/connect.ts": {
+          "3": "bf8e81c7a88912dc7a05e78434d66ed88a96f2bae0ac1466b18604cacb79a97f"
         },
         "functions/mcp-auth.ts": {
           "1": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c",
-          "2": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c"
+          "2": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c",
+          "3": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c"
         },
         "functions/mcp-server.ts": {
           "1": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a",
-          "2": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a"
+          "2": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a",
+          "3": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a"
         },
         "scripts/dev-login.mjs": {
           "1": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305",
-          "2": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305"
+          "2": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305",
+          "3": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305"
         },
         "scripts/mcp-flow-test.mjs": {
           "1": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598",
-          "2": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598"
+          "2": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598",
+          "3": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598"
         },
         "ui/AgentsPanel.svelte": {
           "1": "ef57d3551e51cfd5aa104c7582d602acc2863cb62be0c6a3e9cf4ffeb78e174a",
-          "2": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60"
+          "2": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60",
+          "3": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60"
         }
       },
       "notes": {
         "1": "initial kit extraction (Accountant, Yara Reads)",
-        "2": "AgentsPanel is two plain settings sections (Connect an agent, Connected) in settings.css's classes, with ConfirmButton to disconnect; no heading or styles of its own, so it sits inside a SettingsPage like any other settings"
+        "2": "AgentsPanel is two plain settings sections (Connect an agent, Connected) in settings.css's classes, with ConfirmButton to disconnect; no heading or styles of its own, so it sits inside a SettingsPage like any other settings",
+        "3": "connect.ts: how to add the server in each assistant, from WhatsApp MCP's guides (checked Dec 21, 2026), for any app"
       },
-      "version": 2
+      "version": 3
     },
     "media": {
       "current_files": [
