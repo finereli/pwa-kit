@@ -1,4 +1,4 @@
-// pwa-kit: offline/lib/downloads.svelte.ts v1
+// pwa-kit: offline/lib/downloads.svelte.ts v2
 // Things the person saved on this device on purpose, to use offline: a talk,
 // a meditation, a lesson. Each item is one main file (tracked, with progress)
 // plus small extras (its transcript, its notes) saved best effort.
@@ -11,7 +11,7 @@
 // Usage:
 //   export const downloads = makeDownloads<Episode>({
 //     cache: 'keep:academy-downloads',
-//     files: (ep) => ep.audioKey && { url: `/media/${ep.audioKey}`, extras: [`/api/episodes/${ep.id}/transcript`] },
+//     files: (ep) => (ep.audioKey ? { url: `/media/${ep.audioKey}`, extras: [`/api/episodes/${ep.id}/transcript`] } : null),
 //   })
 //   void downloads.init()            // at boot: what's already on the device
 //   downloads.has(ep) / progress[ep.id] / download(ep) / remove(ep) / clear()

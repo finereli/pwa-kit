@@ -470,19 +470,23 @@
       ],
       "files": {
         "lib/downloads.svelte.ts": {
-          "1": "5460e42cab7549558d3076f5772521596ce7481049e3319ee296257fcd8c3221"
+          "1": "5460e42cab7549558d3076f5772521596ce7481049e3319ee296257fcd8c3221",
+          "2": "0c2ffbf37ff3355251c50542ed614c8197101bb95f9632d266843a0ecb174892"
         },
         "lib/network.svelte.ts": {
-          "1": "8acb643cb415c16df2242a8b5dafc96f2b82546f5a0d5096bce5acc06cf8fac0"
+          "1": "8acb643cb415c16df2242a8b5dafc96f2b82546f5a0d5096bce5acc06cf8fac0",
+          "2": "8acb643cb415c16df2242a8b5dafc96f2b82546f5a0d5096bce5acc06cf8fac0"
         },
         "public/offline-sw.js": {
-          "1": "141fe07f4b3ddf6d2f7b31b8adbd35a1183afc7967e7cd6bbfbd09141896dbcd"
+          "1": "141fe07f4b3ddf6d2f7b31b8adbd35a1183afc7967e7cd6bbfbd09141896dbcd",
+          "2": "141fe07f4b3ddf6d2f7b31b8adbd35a1183afc7967e7cd6bbfbd09141896dbcd"
         }
       },
       "notes": {
-        "1": "New item: network state that trusts 'offline' but verifies 'online' with a real request and retries with backoff (Android fires 'online' before requests get through, so one reload left the app stuck 'offline'), downloads into a keep: cache with progress, and the service-worker part that serves them with byte ranges so seeking works offline. From Academy, so a listener can take a talk on a flight."
+        "1": "New item: network state that trusts 'offline' but verifies 'online' with a real request and retries with backoff (Android fires 'online' before requests get through, so one reload left the app stuck 'offline'), downloads into a keep: cache with progress, and the service-worker part that serves them with byte ranges so seeking works offline. From Academy, so a listener can take a talk on a flight.",
+        "2": "The usage example in downloads.svelte.ts typechecks (a ternary, not ep.audioKey && {...}, which can return an empty string)."
       },
-      "version": 1
+      "version": 2
     },
     "pin-auth": {
       "current_files": [

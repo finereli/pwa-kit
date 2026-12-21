@@ -1,4 +1,4 @@
-// pwa-kit: offline/public/offline-sw.js v1
+// pwa-kit: offline/public/offline-sw.js v2
 // Serves what the person downloaded (lib/downloads.svelte.ts) when there's
 // no connection. Imported by the generated service worker, FIRST, so this
 // fetch listener answers before Workbox's routes:

@@ -1,4 +1,4 @@
-// pwa-kit: offline/lib/network.svelte.ts v1
+// pwa-kit: offline/lib/network.svelte.ts v2
 // Whether the app can reach its server, as the app's own requests find it.
 //
 // The browser's signals are hints, and only one of them can be trusted:
