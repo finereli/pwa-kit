@@ -462,6 +462,28 @@
       },
       "version": 1
     },
+    "offline": {
+      "current_files": [
+        "lib/downloads.svelte.ts",
+        "lib/network.svelte.ts",
+        "public/offline-sw.js"
+      ],
+      "files": {
+        "lib/downloads.svelte.ts": {
+          "1": "5460e42cab7549558d3076f5772521596ce7481049e3319ee296257fcd8c3221"
+        },
+        "lib/network.svelte.ts": {
+          "1": "8acb643cb415c16df2242a8b5dafc96f2b82546f5a0d5096bce5acc06cf8fac0"
+        },
+        "public/offline-sw.js": {
+          "1": "141fe07f4b3ddf6d2f7b31b8adbd35a1183afc7967e7cd6bbfbd09141896dbcd"
+        }
+      },
+      "notes": {
+        "1": "New item: network state that trusts 'offline' but verifies 'online' with a real request and retries with backoff (Android fires 'online' before requests get through, so one reload left the app stuck 'offline'), downloads into a keep: cache with progress, and the service-worker part that serves them with byte ranges so seeking works offline. From Academy, so a listener can take a talk on a flight."
+      },
+      "version": 1
+    },
     "pin-auth": {
       "current_files": [
         "functions/api/_middleware.ts",
@@ -1038,7 +1060,8 @@
           "5": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
           "6": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
           "7": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
-          "8": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02"
+          "8": "27e5d0cd454990b8c2b00be90414805cb0712697f031e45a3b3c74f31e0bad02",
+          "9": "b66788700115f8c1d872adb366b10551a1b2dc6a561d61ca575f7ac641e65095"
         },
         "public/reset.html": {
           "1": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
@@ -1048,7 +1071,8 @@
           "5": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
           "6": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
           "7": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
-          "8": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78"
+          "8": "4c6d10f0cbaa3eb03288cfb2cf8fbe2d276942d8985b0661a29a6664d7204d78",
+          "9": "6e2d53caae4a159197abd4f8f6c5e9493a583e8240f18135ac09c1b2a2ca7f07"
         },
         "src/build.d.ts": {
           "1": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
@@ -1058,7 +1082,8 @@
           "5": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
           "6": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
           "7": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
-          "8": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23"
+          "8": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23",
+          "9": "75cb750134bb6f7bf382d8eb596f138226d3cd19f044fb98e011916026bbcc23"
         },
         "ui/ResetButton.svelte": {
           "1": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
@@ -1068,7 +1093,8 @@
           "5": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
           "6": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
           "7": "46ef88d5ac36d0787c9e45fcea6b757259215ff6ba5a6135a85bd1fd46e58e8b",
-          "8": "665fccf1c79f91e441bf6dceb8de4e539748aa8725bbd3f4f49256c9d39feb6f"
+          "8": "665fccf1c79f91e441bf6dceb8de4e539748aa8725bbd3f4f49256c9d39feb6f",
+          "9": "665fccf1c79f91e441bf6dceb8de4e539748aa8725bbd3f4f49256c9d39feb6f"
         }
       },
       "notes": {
@@ -1079,9 +1105,10 @@
         "5": "navigate fallback leaves /oauth/, /mcp and /.well-known/ to the server (an agent's OAuth link opened the cached app); README: reset() ends Android push subscriptions",
         "6": "pwaOptions keeps theme_color out of the manifest unless the app sets one (explicit undefined, since vite-plugin-pwa otherwise fills in its own green), so Android's navigation bar follows the phone's light/dark instead of one fixed colour.",
         "7": "pwaOptions no longer forces theme_color out of the manifest; the app sets it (the dark surface). Without it Chrome installs a badged shortcut, not a WebAPK.",
-        "8": "ResetButton: 'Update now' (was 'Tap to update'); hover under (hover: hover)"
+        "8": "ResetButton: 'Update now' (was 'Tap to update'); hover under (hover: hover)",
+        "9": "Reload keeps caches named keep:... (updates.reset and reset.html). They hold what the person saved on purpose, like downloaded talks; before this a Reload deleted them. Found in Academy, Dec 2026."
       },
-      "version": 8
+      "version": 9
     },
     "upload": {
       "current_files": [

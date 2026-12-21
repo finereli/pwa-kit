@@ -37,3 +37,7 @@ Play UI sounds (bells) through the Web Audio API, never a second `<audio>` eleme
 ## Transport conventions
 
 Prev: first press restarts if past 5s, second goes back. Skip ±15s. `replaceItem` (history.replaceState) when moving through a queue so five skips don't leave five history entries. Scrubbing holds the displayed position under the thumb and commits on release. Progress bars are LTR even in RTL apps; timecodes use `tabular-nums`.
+
+## Offline listening
+
+Downloads for listening without a connection, and serving them with byte ranges so seeking works, are in `behavior.md` → Offline (kit: `offline/`).

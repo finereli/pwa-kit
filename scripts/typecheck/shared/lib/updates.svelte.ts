@@ -109,7 +109,9 @@ class Updates {
       const regs = await navigator.serviceWorker.getRegistrations()
       await Promise.all(regs.map((r) => r.unregister()))
       const keys = await caches.keys()
-      await Promise.all(keys.map((k) => caches.delete(k)))
+      // A cache named keep:... holds what the person saved on purpose
+      // (downloads, offline/): a reset of the app must not take it.
+      await Promise.all(keys.filter((k) => !k.startsWith('keep:')).map((k) => caches.delete(k)))
     } catch {}
     location.reload()
   }

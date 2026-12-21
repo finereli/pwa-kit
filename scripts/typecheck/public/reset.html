@@ -44,7 +44,8 @@
           await Promise.all(regs.map((r) => r.unregister()))
           if (self.caches) {
             const keys = await caches.keys()
-            await Promise.all(keys.map((k) => caches.delete(k)))
+            // keep:... caches hold what the person saved on purpose (downloads).
+            await Promise.all(keys.filter((k) => !k.startsWith('keep:')).map((k) => caches.delete(k)))
           }
           location.replace('/')
         } catch (e) {

@@ -34,7 +34,7 @@ Register: an update pill/badge/lit icon, never a full-width banner (both familie
 
 Two, always:
 
-- **The reload icon** next to the build number in the drawer. Normally `updates.reset()`: unregister every worker, delete every cache, reload from the network, keep localStorage (login, settings). When an update is waiting it doubles as the update control.
+- **The reload icon** next to the build number in the drawer. Normally `updates.reset()`: unregister every worker, delete every cache except `keep:` ones (the person's downloads, see behavior.md → Offline), reload from the network, keep localStorage (login, settings). When an update is waiting it doubles as the update control.
 - **`/reset.html`** on the app's domain: does the same with none of the app's code. Send that link to someone whose app is stuck on a build older than the reload icon.
 
 ## Versions

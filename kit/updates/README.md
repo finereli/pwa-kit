@@ -27,6 +27,8 @@ Wire: `updates.init({ canReload })` in `main.ts` before mount; `VitePWA(pwaOptio
 - The navigate fallback leaves `/oauth/`, `/mcp` and `/.well-known/` to the server, along with `/api/`: those are pages other software sends the user to (an agent's OAuth consent link), and the cached app must not answer them.
 - Version = `MAJOR.<commit count>`; `BUILD_NUMBER` env overrides for local testing.
 
+- **Reload keeps `keep:` caches.** `updates.reset()` and `reset.html` delete every cache but the ones named `keep:...`, which hold what the person saved on purpose (downloads, the `offline` item). Before v9 a Reload threw away downloaded talks.
+
 ## Seams
 
 `canReload`; `MAJOR` in vite.config; ResetButton labels (`updateLabel`, `resetLabel`); reset.html lang/title/strings/colours; `pwaOptions` manifest, includeAssets, globPatterns, navigateFallbackDenylist (replace it whole: keep the defaults when adding to it).

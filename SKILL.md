@@ -28,7 +28,7 @@ Read `reference/` files on demand, not all at once. Each is self-contained.
 |---|---|
 | Any new app, or the app shell (index.html, layout, drawer, safe areas, scroll, RTL) | `reference/shell.md` |
 | Colors, typography, components, animation, icons, prose | `reference/visual.md` |
-| Boot sequence, sign-in, encryption at rest, sync for local-first apps, settings, keyboard, navigation, install prompts, dates, timing constants, autosave | `reference/behavior.md` |
+| Boot sequence, sign-in, encryption at rest, sync for local-first apps, settings, keyboard, navigation, install prompts, offline and downloads, dates, timing constants, autosave | `reference/behavior.md` |
 | Service worker, caching, versions, the update/reload flow | `reference/updates.md` |
 | A chat or realtime app (WebSocket, reconnection, send path, streaming), or an app with an agent in it | `reference/chat.md` |
 | Audio or video playback | `reference/media.md` |
@@ -55,6 +55,7 @@ Read `reference/` files on demand, not all at once. Each is self-contained.
 | `push` | web push on Workers (RFC 8291 + VAPID on WebCrypto), subscribe routes, client state, SW handlers, keeping push on across a reset | notime |
 | `guide` | The app's guide for its embedded agent: an `app_guide` tool the agent reads when asked how the app works, the note for its instructions, a hidden line that records the lookup, and the guide's template | Mundo, Dec 2026 |
 | `toast` | error toasts + optimistic-update revert pattern | Yael's admin |
+| `offline` | network state that verifies 'online' with a real request (retry with backoff), downloads to a `keep:` cache with progress, the service-worker part that serves them with byte ranges | Academy, Dec 2026 |
 | `confirm` | ConfirmButton: inline two-step confirm in place ("Sure?"), shape unchanged | 100 Shots |
 | `reorder` | touch-first drag-to-reorder (pointer events, edge autoscroll) | Yael's admin |
 | `shell` | base.css tokens/reset, TopBar, Drawer, AccountMenu, Btn, index.html, App/main templates, vite/ts/svelte/package config | Yael's app/admin, Angel (balanced sidebar, account menu) |

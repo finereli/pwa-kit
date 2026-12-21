@@ -255,6 +255,25 @@ A small card that drops in from the top, not a modal. (It used to be a lower-thi
 - Compact enough to not obstruct the main content
 - Auto-dismiss after install; session-dismiss on close
 
+## Offline
+
+Kit: `offline/` (network state, downloads, the service worker part). The shell itself works offline already (the precache); this is about the app's data.
+
+### Knowing you're offline
+
+The browser's `offline` event is reliable; its `online` event isn't. It fires before requests get through (Android leaving airplane mode: the event comes and the next fetch still fails), so an app that reloads once on it stays "offline" until someone refreshes by hand. Trust `offline` and say so at once. Treat `online` as a reason to check: make a real request, and retry with backoff (1s, 2s, 4s… up to 30s) until one answers. Check again when the app comes back to the foreground. The app's own requests count too: a fetch that throws means offline, any answer (even an error status) means online.
+
+The offline line says what still works: "You're offline. You can still listen to the talks you downloaded." Lists keep showing what they last loaded (the data store's cache), so the line is a note above the content, never a replacement for it.
+
+### Downloads
+
+When people will want something without a connection (a talk on a flight, a meditation in the woods), let them download it, one item at a time, from the item's page: "Download for offline · 5.4 MB", progress while it runs (tap to cancel), then "On this device" with a way to remove it. Downloaded items get a small mark in lists. Settings has a Downloads section with how many and how much space, and "Clear downloads" behind a confirm.
+
+- **The person's data, not a cache.** Downloads live in a Cache Storage cache named `keep:<app>-downloads`, and Reload (`updates.reset`, `reset.html`) leaves `keep:` caches alone. A reset is for a stuck app; losing a download someone made for a flight is data loss.
+- **Seeking works offline.** The service worker answers media requests from the saved file with byte ranges (206), since `<audio>` and `<video>` seek with them.
+- Ask for persistent storage (`navigator.storage.persist()`) on the first download, so the browser doesn't evict it.
+- A download is keyed by its file's URL. When the file is replaced (a new upload gets a new URL), the item shows as not downloaded again rather than playing the old file against the new transcript.
+
 ## Date & time formatting
 
 Never show raw ISO strings to users. Format dates for the context.
