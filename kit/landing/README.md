@@ -9,7 +9,8 @@ The words come from the `copywriting` skill, and what the products share (struct
 
 | Kit file | Goes to | What |
 |---|---|---|
-| `functions/page.ts` | next to the app's server code | `renderLanding(content)` returns the page's HTML, `renderArticle(article)` an article in the same look; `landingResponse(html)` wraps either for GET |
+| `functions/page.ts` | next to the app's server code | `renderLanding(content)` returns the page's HTML, `renderArticle(article)` an article in the same look, `renderAccount(page)` a signed-in page; `landingResponse(html)` wraps either for GET |
+| `client/account-ui.ts` | with the app's browser script (bundled) | the pieces of an account page: `card`, `stats`, `meter`, `rows`, `confirmIn`, `quiet` and a few small helpers |
 | `functions/fleet.ts` | beside it | `FLEET`, every product's headline and subhead as its own page states them (for the "one more thing" cards), and the Claude and OpenAI marks |
 
 Plain TypeScript, no dependencies, no build step: a Worker renders the page once at startup and serves the string.
@@ -27,6 +28,21 @@ Write the app's `landing.ts` as a `LandingContent` object and serve `renderLandi
 - `nav` (optional): top bar links before `topLink`, such as an article.
 
 `renderArticle(article)` puts a longer piece in the same look (top bar, type, accent, one readable column, an optional close back to the start). The body is trusted HTML. Serve it with `landingResponse(html)` on its own path.
+
+## Account pages
+
+Most Fleet products aren't SaaS apps with a dashboard. They're a landing page plus one or two signed-in pages where a person links something, checks its state, or changes it: WhatsApp MCP's linked numbers and agents, Pyramid's import. `renderAccount(page)` gives those pages the landing page's top bar, type and accent, a heading, and an empty column (`#app`) for the app's script to fill with the pieces in `client/account-ui.ts`. The pattern comes from WhatsApp MCP's page, where it held up through multiple numbers, imports and agents.
+
+- **A card for each thing the person has** (a linked number, an import, their memory): its name, a line under it, its state as a pill, and what's in it. Pills use three tones: `ok` (Linked, Ready, Done), `busy` (Importing) and `warn` (Not linked, Full, Stopped). A card says its state in a word before any sentence.
+- **Inside a card:** a few numbers side by side (`stats`), a `meter` for progress or a limit (a moving one while there's no number yet), and one muted line that says what the numbers mean ("34% of the 250,000-message limit"). Steps the person has to take go in the card too, one at a time.
+- **The card's own actions along its bottom** (`actionBar`): Rename, Unlink, Remove. Something that can't be undone asks first, inside that bar (`confirmIn`): the question, the action in red, Cancel. No dialogs.
+- **Lists as rows** (`rows`): connected agents, each with its own quiet action on the right.
+- **Sections below the cards** get an `h2` (Agents, Updates) and stay short. A `details` element keeps instructions out of the way once they've been followed ("Connect another agent").
+- **A quiet footer** (`quiet`) for Sign out and Delete everything, never inside a card.
+- **While something runs,** poll every few seconds and redraw; when idle, every 30 s or not at all. Don't redraw while the person is mid-action (renaming, confirming).
+- **Signed out,** the same page shows the heading, a line saying what signing in is for, and one button.
+
+Write the words with the `writing` skill: the person's side of the page, what they can do and what they'll see.
 
 ## The chat in the picture
 
