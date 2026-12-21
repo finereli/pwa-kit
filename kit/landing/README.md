@@ -10,7 +10,7 @@ The words come from the `copywriting` skill, and what the products share (struct
 | Kit file | Goes to | What |
 |---|---|---|
 | `functions/page.ts` | next to the app's server code | `renderLanding(content)` returns the page's HTML, `renderArticle(article)` an article in the same look, `renderAccount(page)` a signed-in page; `landingResponse(html)` wraps either for GET |
-| `client/account-ui.ts` | with the app's browser script (bundled) | the pieces of an account page: `card`, `stats`, `meter`, `rows`, `confirmIn`, `quiet` and a few small helpers |
+| `client/account-ui.ts` | with the app's browser script (bundled) | the pieces of an account page: `card`, `stats`, `meter`, `rows`, `tags`, `confirmIn`, `quiet` and a few small helpers |
 | `functions/fleet.ts` | beside it | `FLEET`, every product's headline and subhead as its own page states them (for the "one more thing" cards), and the Claude and OpenAI marks |
 
 Plain TypeScript, no dependencies, no build step: a Worker renders the page once at startup and serves the string.
@@ -37,6 +37,7 @@ Most Fleet products aren't SaaS apps with a dashboard. They're a landing page pl
 - **Inside a card:** a few numbers side by side (`stats`), a `meter` for progress or a limit (a moving one while there's no number yet), and one muted line that says what the numbers mean ("34% of the 250,000-message limit"). Steps the person has to take go in the card too, one at a time.
 - **The card's own actions along its bottom** (`actionBar`): Rename, Unlink, Remove. Something that can't be undone asks first, inside that bar (`confirmIn`): the question, the action in red, Cancel. No dialogs.
 - **Lists as rows** (`rows`): connected agents, each with its own quiet action on the right.
+- **Tags for a glimpse** (`tags`): short names with a count, for what a long job is building while it runs (the topics an import files notes under). Show the shape of the result, not the result itself: names and counts, never the items.
 - **Sections below the cards** get an `h2` (Agents, Updates) and stay short. A `details` element keeps instructions out of the way once they've been followed ("Connect another agent").
 - **A quiet footer** (`quiet`) for Sign out and Delete everything, never inside a card.
 - **While something runs,** poll every few seconds and redraw; when idle, every 30 s or not at all. Don't redraw while the person is mid-action (renaming, confirming).
