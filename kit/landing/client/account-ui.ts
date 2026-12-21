@@ -1,4 +1,4 @@
-// pwa-kit: landing/client/account-ui.ts v18
+// pwa-kit: landing/client/account-ui.ts v19
 /**
  * account-ui.ts - the pieces of an account page (renderAccount in functions/page.ts), for the
  * app's browser script. Bundle it with the script (esbuild), or copy what you need into an

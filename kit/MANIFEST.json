@@ -296,7 +296,8 @@
       "files": {
         "client/account-ui.ts": {
           "17": "9f376e72e75fe8e8a4bf32dfdc287bc2bbbb806c3991875eb3df9bd49a888e13",
-          "18": "c277aa1663a49131650ae6e12c1223a6339f0b489bb4d9ca6a4f2f47e3aab403"
+          "18": "c277aa1663a49131650ae6e12c1223a6339f0b489bb4d9ca6a4f2f47e3aab403",
+          "19": "c277aa1663a49131650ae6e12c1223a6339f0b489bb4d9ca6a4f2f47e3aab403"
         },
         "functions/fleet.ts": {
           "1": "702263b295a2618de8076d1b5d3edff9fa0ecc6e5e8af4ef80edc475c6b6dfdc",
@@ -309,6 +310,7 @@
           "16": "820dda3e176e9032ac0052a6d3658463a9a13faa6dcfe65efb41a7a956732d4a",
           "17": "820dda3e176e9032ac0052a6d3658463a9a13faa6dcfe65efb41a7a956732d4a",
           "18": "820dda3e176e9032ac0052a6d3658463a9a13faa6dcfe65efb41a7a956732d4a",
+          "19": "820dda3e176e9032ac0052a6d3658463a9a13faa6dcfe65efb41a7a956732d4a",
           "2": "a2e4789ce590454f59089a608a39dc44f52e1acbd1cc3bf88d4dac542a2a1a93",
           "3": "3edca23e9f52f60665fbcc9171b1b835b1d9a82aa103663ddb6cf3d6c5893e82",
           "4": "3be68dcf35352abd48343c53cc8f30304d5724e89074b6898a29290f375e7c3d",
@@ -329,6 +331,7 @@
           "16": "71ed82e44e052a6d830d3d1ddeb8785e5832e2f10405b71e6da9887bb8c4c124",
           "17": "ff8137bd469289b43f2e05551e44088135fe62654a43bdd8d76d9377caf9a096",
           "18": "e2b4a69ff389a9ed04e0b5fd2fde6a0501a1fe8a9227341c535c60df76e4a98f",
+          "19": "e4cc4857ae3e537078b7b3120678b4d62988deacbb9f35bf4c0664754a610d70",
           "2": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "3": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
           "4": "8fc5ccc76e40caa99496cd1f9107cfced367baa6a309aaecb85ce86dd371ab9c",
@@ -350,6 +353,7 @@
         "16": "Gemini mark for install tabs",
         "17": "account pages: renderAccount and client/account-ui.ts, the card pattern from WhatsApp MCP's dashboard, first used by Pyramid's import page",
         "18": "account pages: tags, for a glimpse of what a long job is building",
+        "19": "install tabs: optional 'more' link to the full steps",
         "2": "Optional explain section, top-bar nav links, subhead as paragraphs; renderArticle for a longer piece in the same look; Pyramid's new subhead in FLEET",
         "3": "Pyramid's headline: for personal AI agents",
         "4": "Pyramid's subhead wording",
@@ -359,7 +363,7 @@
         "8": "v8: an icon on the action button, the WhatsApp mark, the chat scrolls with the answer, guidance for the chat in the README; WhatsApp MCP's new headline",
         "9": "Pyramid's subhead: concrete examples, less to explain (merged from main's v5)"
       },
-      "version": 18
+      "version": 19
     },
     "login": {
       "current_files": [
@@ -401,43 +405,59 @@
         "db/mcp.sql": {
           "1": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab",
           "2": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab",
-          "3": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab"
+          "3": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab",
+          "4": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab",
+          "5": "ffcf9475bb0e22665a8e6b8fcb3f446e5af90a8f6e1d3b7ff77b052350d168ab"
         },
         "functions/connect.ts": {
-          "3": "bf8e81c7a88912dc7a05e78434d66ed88a96f2bae0ac1466b18604cacb79a97f"
+          "3": "bf8e81c7a88912dc7a05e78434d66ed88a96f2bae0ac1466b18604cacb79a97f",
+          "4": "922eeeabf173b9be5e37591e12818146667b577f9136edebe6a5b4a9e644c661",
+          "5": "9c9d9a6dcd9e5cd98d039af5637e3ad59f04459be5370a898ab72acc72414c1e"
         },
         "functions/mcp-auth.ts": {
           "1": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c",
           "2": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c",
-          "3": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c"
+          "3": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c",
+          "4": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c",
+          "5": "83831b653d40877e4610490aa33d69d07f6221cefc93d7a1935797fbdfcca51c"
         },
         "functions/mcp-server.ts": {
           "1": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a",
           "2": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a",
-          "3": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a"
+          "3": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a",
+          "4": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a",
+          "5": "37e93a767cff6d86ad8049750a52ec06c0dde779aad2207b5c694a9017571b7a"
         },
         "scripts/dev-login.mjs": {
           "1": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305",
           "2": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305",
-          "3": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305"
+          "3": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305",
+          "4": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305",
+          "5": "8738f970fe9b8f40df8959ea24ce68e9b3bfe556916fc720ed8846b10aff9305"
         },
         "scripts/mcp-flow-test.mjs": {
           "1": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598",
           "2": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598",
-          "3": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598"
+          "3": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598",
+          "4": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598",
+          "5": "23669eb0f27a6027546fc504277dda053a74a7a480df6f21f8de58fe950b0598"
         },
         "ui/AgentsPanel.svelte": {
           "1": "ef57d3551e51cfd5aa104c7582d602acc2863cb62be0c6a3e9cf4ffeb78e174a",
           "2": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60",
-          "3": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60"
+          "3": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60",
+          "4": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60",
+          "5": "4151b7521b311db0d114d472f930fed771334e4ba5fb2aef357cc88fffeebf60"
         }
       },
       "notes": {
         "1": "initial kit extraction (Accountant, Yara Reads)",
         "2": "AgentsPanel is two plain settings sections (Connect an agent, Connected) in settings.css's classes, with ConfirmButton to disconnect; no heading or styles of its own, so it sits inside a SettingsPage like any other settings",
-        "3": "connect.ts: how to add the server in each assistant, from WhatsApp MCP's guides (checked Dec 21, 2026), for any app"
+        "3": "connect.ts: how to add the server in each assistant, from WhatsApp MCP's guides (checked Dec 21, 2026), for any app",
+        "4": "connect.ts: Gemini guide (Google help, Dec 21 2026), short lines and installTabs for a landing page",
+        "5": "connect.ts: Gemini guide (Google help, Dec 21 2026), short lines and installTabs for a landing page"
       },
-      "version": 3
+      "version": 5
     },
     "media": {
       "current_files": [
