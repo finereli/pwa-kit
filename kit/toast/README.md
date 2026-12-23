@@ -26,7 +26,7 @@ async function toggle(row) {
 
 ## Decisions baked in
 
-- Error-only API (`toasts.error`). Success needs no toast - the optimistic UI *is* the success feedback. Add other kinds only when an app actually needs them.
+- `toasts.error` for failures, and `toasts.info` (the app's ink on its surface, 6s) for a line of guidance after an action: a closed ask saying where the option lives (install/, push/). Success needs no toast - the optimistic UI *is* the success feedback.
 - A repeat of a message already on screen extends its timer instead of stacking an identical pill.
 - Auto-dismiss after 4s; tap dismisses. Pills are buttons - no separate close affordance.
 - Fixed above `--safe-bottom`, centered (RTL needs nothing), `z-index` above the app shell, `pointer-events: none` on the container so the empty strip never blocks taps.

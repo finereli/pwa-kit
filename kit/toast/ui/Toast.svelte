@@ -1,4 +1,4 @@
-<!-- pwa-kit: toast/ui/Toast.svelte v1 -->
+<!-- pwa-kit: toast/ui/Toast.svelte v2 -->
 <script lang="ts">
   // Renders the toasts store as pills fixed above the bottom safe area.
   // Mount once at the app root. Tap dismisses; they also auto-dismiss
@@ -11,6 +11,7 @@
   {#each toasts.items as t (t.id)}
     <button
       class="toast"
+      class:info={t.kind === 'info'}
       transition:fly={{ y: 12, duration: 200 }}
       onclick={() => toasts.dismiss(t.id)}
     >
@@ -44,5 +45,10 @@
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
     text-align: center;
     cursor: pointer;
+  }
+  /* Guidance, not a failure: the app's own ink on its surface. */
+  .toast.info {
+    background: var(--text-primary, #222);
+    color: var(--bg-surface, #fff);
   }
 </style>
