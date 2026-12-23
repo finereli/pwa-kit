@@ -17,7 +17,7 @@ Every app starts with this. Don't skip any of it.
 
 `user-scalable=no` is a deliberate choice: this is an app, not a page, and pinch-zoom on a player or a chat reads as broken. Accessibility purists disagree; we chose app-feel. `interactive-widget=resizes-content` plus a `position: fixed; inset: 0` shell that never scrolls is what makes the keyboard resize the layout instead of pushing it. (The kit's `index.html` carries it; it had been missing there.)
 
-The theme-color meta tag should update dynamically when dark mode toggles: accent color in light mode, surface color in dark mode.
+The theme-color meta tag should update dynamically when dark mode toggles: the soft accent (the top bar's colour) in light mode, surface color in dark mode.
 
 ### Height handling
 

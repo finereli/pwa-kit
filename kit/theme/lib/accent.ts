@@ -1,4 +1,4 @@
-// pwa-kit: theme/lib/accent.ts v3
+// pwa-kit: theme/lib/accent.ts v4
 // The person's accent colour. Saved per user on the server (it follows them
 // across devices); this device caches it so the first paint is already right.
 // Call setAccent(storedAccent()) in main.ts before mount, and again whenever the

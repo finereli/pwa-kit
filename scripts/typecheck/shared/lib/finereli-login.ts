@@ -1,4 +1,4 @@
-// pwa-kit: login/lib/finereli-login.ts v1
+// pwa-kit: login/lib/finereli-login.ts v2
 // Sign in through login.finereli.com, the one Google sign-in for every app.
 // One instance per app (see account.example.svelte.ts):
 //

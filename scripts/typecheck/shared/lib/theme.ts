@@ -22,7 +22,8 @@
 //    one hex. Dark mode mutes saturation, lifts lightness and tints the
 //    backgrounds with the hue at 14-18% L so a saturated red stays legible
 //    and never neon. Sets theme-color to the dark surface in dark mode and
-//    to the accent in light.
+//    to the soft accent in light, the top bar's colour, so the status bar
+//    and the bar read as one band.
 
 const DARK_KEY = 'app.dark.v1'
 const DARK_SURFACE = '#1e1e2e' // Catppuccin Mocha base
@@ -78,7 +79,7 @@ export function applyAccent(hex: string, dark: boolean = isDark()) {
   set('--accent-deep', 'var(--c-600)')
   set('--accent-light', 'var(--c-300)')
   set('--accent-soft', 'var(--c-100)')
-  setThemeColorMeta(dark ? DARK_SURFACE : hex)
+  setThemeColorMeta(dark ? DARK_SURFACE : `hsl(${h}, ${Math.min(s, 95)}%, 93%)`)
 }
 
 export function setThemeColorMeta(color: string) {

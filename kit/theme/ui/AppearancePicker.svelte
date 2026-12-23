@@ -1,4 +1,4 @@
-<!-- pwa-kit: theme/ui/AppearancePicker.svelte v3 -->
+<!-- pwa-kit: theme/ui/AppearancePicker.svelte v4 -->
 <script lang="ts">
   // Light / Dark / Match device, as a segmented control. Shares the appearance
   // rune with the sidebar's one-tap toggle, so the two never disagree.

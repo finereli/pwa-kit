@@ -12,9 +12,9 @@ These are the names the kit's shared components reference. An app defines the va
 :root {
   /* identity */
   --accent: …;          /* buttons, links, the lit update icon */
-  --accent-deep: …;     /* top bar, login background, hover of primary */
+  --accent-deep: …;     /* login background, hover of primary */
   --accent-light: …;    /* subtitles on accent surfaces */
-  --accent-soft: …;     /* tinted surface for selected/current rows */
+  --accent-soft: …;     /* top bar, tinted surface for selected/current rows */
   /* neutrals */
   --bg-surface: …;      /* page */
   --bg-raised: …;       /* cards, inputs */
