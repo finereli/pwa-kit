@@ -1,4 +1,4 @@
-// pwa-kit: shell/vite.config.ts v18
+// pwa-kit: shell/vite.config.ts v19
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import { svelte } from '@sveltejs/vite-plugin-svelte'
