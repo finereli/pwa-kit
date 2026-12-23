@@ -1,4 +1,4 @@
-// pwa-kit: shell/src/main.ts v19
+// pwa-kit: shell/src/main.ts v20
 import './app.css'
 import { mount } from 'svelte'
 import App from './App.svelte'
