@@ -20,6 +20,7 @@ The app skeleton: tokens + reset, top bar, drawer/sidebar, button, `index.html`,
 - Drawer: `min(78vw, 300px)`, slides from the start edge in either direction, permanent sidebar ≥768px with `.shell { margin-inline-start }`, Escape closes, host closes on navigation. `inert` whenever it's off screen, so the footer snippet's controls need no tabindex from the host (the permanent sidebar used to be aria-hidden and out of the tab order). Hover styles sit in `@media (hover: hover)`, so a tapped button doesn't keep its hover colour on a phone.
 - Components reference only the token names in `base.css`; re-skinning is redefining values.
 - `beforeinstallprompt` captured inline in `index.html`.
+- A boot guard inline in `index.html`, ahead of the bundle: errors before and after the app starts go to the server (`/api/client-log`, kit remote-log/), and a screen still blank after ten seconds offers the reset page (kit updates/).
 - `npm run build` runs `svelte-check` first: the type check is part of the build.
 
 ## Seams

@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/ui/TopBar.svelte v17 -->
+<!-- pwa-kit: shell/ui/TopBar.svelte v18 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   // The one bar at the top of every screen. `leading` decides whether it opens

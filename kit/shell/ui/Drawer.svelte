@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/ui/Drawer.svelte v17 -->
+<!-- pwa-kit: shell/ui/Drawer.svelte v18 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   import { MediaQuery } from 'svelte/reactivity'
