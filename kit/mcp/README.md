@@ -108,6 +108,7 @@ in mcp-auth.ts), the tools, the `instructions`, and `context`.
   exactly what to change. Yara Reads' `src/agent-guide.txt` is the model.
 - **Writes need an owner column.** If agents can add content, mark it with the account (`owner`) and check the public/anonymous
   queries exclude it.
+- **Let the agent report problems.** Its user often never sees the error. The `feedback` item is the tool for that, with the contact lines for the page.
 - **An agent with a browser should be able to see its work**: a one-hour read-only preview link (`preview_url` in Yara Reads).
 
 ## Verify

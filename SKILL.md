@@ -50,6 +50,7 @@ Read `reference/` files on demand, not all at once. Each is self-contained.
 | `auth` | Own Google client: sign-in + 90-day D1 sessions, token verification, `/api/auth`, middleware, schema, Login, double-locked dev bypass. Only when the app needs more than identity or isn't Eli's (see behavior.md → Auth) | Yael's app/admin, after the journal leak + preview review |
 | `pin-auth` | PIN keypad login for single-user apps: keypad + desktop keyboard entry, PIN-as-credential store, Pages-secret middleware, `/api/auth/check` | Accountant |
 | `mcp` | MCP server for the user's own agents: OAuth 2.1 approved with Google, JSON-RPC endpoint, Agents settings panel, local flow test (see the `mcp-server` skill) | Accountant, Yara Reads |
+| `feedback` | how agents report bugs and ask for features: a `send_feedback` tool that opens a GitHub issue (private if the app has a private repo), which wakes a session that fixes it or asks the owner, five a day; plus the contact lines for the page. For any service used mostly through agents | WhatsApp MCP, Mesh |
 | `api` | fetch wrapper: bearer, JSON, 401 funnel | Yael's admin |
 | `save` | SaveTracker, SaveStatus, AutoTextarea (autosave-first) | Yael's admin |
 | `push` | web push on Workers (RFC 8291 + VAPID on WebCrypto), subscribe routes, client state, SW handlers, keeping push on across a reset | notime |

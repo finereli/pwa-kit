@@ -158,6 +158,28 @@
       },
       "version": 1
     },
+    "feedback": {
+      "current_files": [
+        "db/feedback.sql",
+        "functions/feedback.ts",
+        "test/feedback.test.mjs"
+      ],
+      "files": {
+        "db/feedback.sql": {
+          "1": "79f1c6db2a2ff8b8d8398400ee6c52cceb950d0502899e76c12fecb3a57542cf"
+        },
+        "functions/feedback.ts": {
+          "1": "f245a377e2db655217364bcd4039b5b6caf4891e1c883a71bfd616dbff193256"
+        },
+        "test/feedback.test.mjs": {
+          "1": "53a198767dfcfe3feb9bda354e567a15777f239c8bad5d18b4b252e734767cb6"
+        }
+      },
+      "notes": {
+        "1": "initial kit extraction (WhatsApp MCP, Mesh): send_feedback tool, GitHub issue in the private repo or the public one, a standing pull request that wakes the session handling reports, contact lines for the page"
+      },
+      "version": 1
+    },
     "format": {
       "current_files": [
         "lib/format.ts"
