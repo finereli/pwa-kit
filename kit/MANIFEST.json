@@ -166,19 +166,23 @@
       ],
       "files": {
         "db/feedback.sql": {
-          "1": "79f1c6db2a2ff8b8d8398400ee6c52cceb950d0502899e76c12fecb3a57542cf"
+          "1": "79f1c6db2a2ff8b8d8398400ee6c52cceb950d0502899e76c12fecb3a57542cf",
+          "2": "79f1c6db2a2ff8b8d8398400ee6c52cceb950d0502899e76c12fecb3a57542cf"
         },
         "functions/feedback.ts": {
-          "1": "f245a377e2db655217364bcd4039b5b6caf4891e1c883a71bfd616dbff193256"
+          "1": "f245a377e2db655217364bcd4039b5b6caf4891e1c883a71bfd616dbff193256",
+          "2": "68b5344fd34ee1a86171757e7985a00b5b725e6e45f8fb4819a66ad2c688bf0f"
         },
         "test/feedback.test.mjs": {
-          "1": "53a198767dfcfe3feb9bda354e567a15777f239c8bad5d18b4b252e734767cb6"
+          "1": "53a198767dfcfe3feb9bda354e567a15777f239c8bad5d18b4b252e734767cb6",
+          "2": "53a198767dfcfe3feb9bda354e567a15777f239c8bad5d18b4b252e734767cb6"
         }
       },
       "notes": {
-        "1": "initial kit extraction (WhatsApp MCP, Mesh): send_feedback tool, GitHub issue in the private repo or the public one, a standing pull request that wakes the session handling reports, contact lines for the page"
+        "1": "initial kit extraction (WhatsApp MCP, Mesh): send_feedback tool, GitHub issue in the private repo or the public one, a standing pull request that wakes the session handling reports, contact lines for the page",
+        "2": "the token needs Pull requests as well as Issues, and a comment that fails is logged"
       },
-      "version": 1
+      "version": 2
     },
     "format": {
       "current_files": [

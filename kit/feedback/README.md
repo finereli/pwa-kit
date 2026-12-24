@@ -35,7 +35,7 @@ With the MCP SDK, build the zod schema from the exported limits and help texts (
 Then, once per app:
 
 1. Choose the repo. With one public repo, use it and set `public: true`. When a private repo wraps a public core (WhatsApp MCP), use the private one and set `public: false`. Turn issues on and create the `from-agent` label.
-2. A fine-grained GitHub token for that one repository, with Issues read and write and nothing else. Only the owner can create it, on GitHub's site. This link fills in the form except for the repository: `https://github.com/settings/personal-access-tokens/new?name=<app>-feedback&issues=write&expires_in=365`. Store it as the `GITHUB_TOKEN` secret. Until it's set the tool isn't offered, so it's safe to deploy first.
+2. A fine-grained GitHub token for that one repository, with Issues and Pull requests read and write and nothing else. (Mesh's first token had Issues only: the issue opened, the comment never appeared.) Only the owner can create it, on GitHub's site. This link fills in the form except for the repository: `https://github.com/settings/personal-access-tokens/new?name=<app>-feedback&issues=write&pull_requests=write&expires_in=365`. Store it as the `GITHUB_TOKEN` secret. Until it's set the tool isn't offered, so it's safe to deploy first.
 3. The session that handles reports (Claude Code in the cloud, with the repo attached). Open a draft pull request that nobody will merge, lock its conversation so only collaborators can comment, and put its number in a `FEEDBACK_PR` var. Subscribe the session to it with `subscribe_pr_activity`. Each report leaves "New report: #12" there, and the session wakes.
 4. When an account is deleted, delete its `feedback_reports` rows. The issue stays public; it names nobody.
 
@@ -68,4 +68,4 @@ Drop "Reports and" if yours are private. Leave out the sentence about the agent 
 ## Verify
 
 1. `node --experimental-strip-types --test test/feedback.test.mjs`
-2. After deploying with the token: ask an agent to send a test idea called "Test report, please close". Check the issue and its labels, and that the session woke. Close the issue.
+2. After deploying with the token: ask an agent to send a test idea called "Test report, please close". Check the issue and its labels, and that the session woke. Close the issue. If it didn't wake, the Worker's logs have `comment failed` with GitHub's status.

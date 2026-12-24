@@ -1,4 +1,4 @@
-// pwa-kit: feedback/test/feedback.test.mjs v1
+// pwa-kit: feedback/test/feedback.test.mjs v2
 // node --experimental-strip-types --test test/feedback.test.mjs, with feedback.ts beside it (change the import to where it lives).
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
