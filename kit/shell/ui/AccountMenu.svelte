@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/ui/AccountMenu.svelte v21 -->
+<!-- pwa-kit: shell/ui/AccountMenu.svelte v22 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   // The account button at the start of the drawer footer: avatar (or an

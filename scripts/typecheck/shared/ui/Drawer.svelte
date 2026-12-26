@@ -1,4 +1,4 @@
-<!-- pwa-kit: shell/ui/Drawer.svelte v21 -->
+<!-- pwa-kit: shell/ui/Drawer.svelte v22 -->
 <script lang="ts">
   import type { Snippet } from 'svelte'
   import { MediaQuery } from 'svelte/reactivity'
@@ -19,14 +19,13 @@
   // entry's `menu` ([{ label, run }]) opens with a long press on a phone, a
   // right-click or the dots that show on hover on a computer. Nobody finds a
   // long press by themselves, so keep whatever it offers somewhere else too.
-  // `run` replaces going to the entry's hash. A group with `fold` starts
-  // closed under its title (hidden or archived things). brand snippet
+  // brand snippet
   // (logo + name), footer snippet: one row, the same height as the brand band -
   // AccountMenu (avatar + name, opens Sign out and friends) on the start side,
   // icon buttons on the end (ResetButton, light/dark, settings). Seams:
   // closeLabel, moreLabel, width.
-  export interface DrawerEntry { label: string; hash: string; current?: boolean; count?: number; note?: string; done?: boolean; run?: () => void; menu?: { label: string; run: () => void }[] }
-  export interface DrawerGroup { title?: string; fold?: boolean; entries: DrawerEntry[] }
+  export interface DrawerEntry { label: string; hash: string; current?: boolean; count?: number; note?: string; done?: boolean; menu?: { label: string; run: () => void }[] }
+  export interface DrawerGroup { title?: string; entries: DrawerEntry[] }
   // `list` replaces the generated entries, for a list that needs its own rows
   // (labels with actions, per-row menus).
   let { open = false, onclose, entries = [], groups, brand, list, footer, closeLabel = 'Close menu', moreLabel = 'More' }: {
@@ -42,8 +41,6 @@
     location.hash = hash
     onclose?.()
   }
-
-  let unfolded = $state<Record<string, boolean>>({})
 
   // The open row menu. It sits in the nav, not the list, which would clip it.
   let nav = $state<HTMLElement>()
@@ -87,8 +84,7 @@
   }
   function pick(e: DrawerEntry) {
     if (held) return void (held = false)
-    if (e.run) e.run()
-    else go(e.hash)
+    go(e.hash)
   }
   function outside(ev: PointerEvent) {
     if (menu && !(ev.target as Element).closest?.('.row-menu, .dots')) menu = null
@@ -118,16 +114,8 @@
     <ul onscroll={() => (menu = null)}>
       {#each sections as g, i}
         {#if i > 0}<li class="separator"></li>{/if}
-        {@const closed = !!g.fold && !unfolded[g.title ?? '']}
-        {#if g.fold}
-          <li>
-            <button class="fold" aria-expanded={!closed} onclick={() => (unfolded[g.title ?? ''] = closed)}>
-              {g.title}
-              <svg class:closed viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
-            </button>
-          </li>
-        {:else if g.title}<li class="section-label">{g.title}</li>{/if}
-        {#each closed ? [] : g.entries as e}
+        {#if g.title}<li class="section-label">{g.title}</li>{/if}
+        {#each g.entries as e}
           <li class:has-menu={!!e.menu?.length} class:menu-open={!!menu && menu.items === e.menu}>
             <button class:current={e.current} class:noted={!!e.note} onclick={() => pick(e)} onpointerdown={(ev) => press(ev, e)} onpointerup={lift} onpointercancel={lift} onpointermove={drag} oncontextmenu={(ev) => context(ev, e)}>
               {#if e.note}<span class="entry"><span>{e.label}</span><span class="note">{e.note}</span></span>{:else}{e.label}{/if}
@@ -266,10 +254,6 @@
   /* A long press opens the menu, not the phone's text selection. */
   .has-menu > button { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
   .menu-open > button:first-child { background: var(--bg-hover); }
-  ul button.fold { justify-content: flex-start; gap: 6px; padding-block: 9px; font-size: 0.85rem; }
-  .fold svg { transition: transform 0.15s; }
-  .fold svg.closed { transform: rotate(-90deg); }
-  :global([dir='rtl']) .fold svg.closed { transform: rotate(90deg); }
   /* The dots are for a mouse or a keyboard; a finger has the long press. They
      take the place of the check, upright and at the very edge, so a long
      label doesn't run into them. */
