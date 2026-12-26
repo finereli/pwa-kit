@@ -1,4 +1,4 @@
-// pwa-kit: toast/lib/toast.svelte.ts v1
+// pwa-kit: toast/lib/toast.svelte.ts v2
 // Transient error toasts for optimistic updates (reference/behavior.md,
 // "Optimistic updates"): apply the change locally first, fire the write,
 // and on failure revert local state and call toast.error(). The toast is
@@ -8,8 +8,11 @@
 //
 // One module-level store; mount <Toast /> (ui/Toast.svelte) once at the
 // app root to render it.
+//
+// toast.info() is the quiet kind, for a line of guidance after an action
+// (a dismissed ask saying where the option lives, kit install/ and push/).
 
-export type ToastItem = { id: number; text: string }
+export type ToastItem = { id: number; text: string; kind: 'error' | 'info' }
 
 class Toasts {
   items = $state<ToastItem[]>([])
@@ -17,6 +20,15 @@ class Toasts {
   #timers = new Map<number, ReturnType<typeof setTimeout>>()
 
   error(text: string, ms = 4000) {
+    this.#show(text, 'error', ms)
+  }
+
+  // Longer by default: it's something to read, not a failure to notice.
+  info(text: string, ms = 6000) {
+    this.#show(text, 'info', ms)
+  }
+
+  #show(text: string, kind: ToastItem['kind'], ms: number) {
     // A repeat of a message already on screen extends it instead of
     // stacking an identical pill.
     const existing = this.items.find(t => t.text === text)
@@ -26,7 +38,7 @@ class Toasts {
       return
     }
     const id = ++this.#id
-    this.items = [...this.items, { id, text }]
+    this.items = [...this.items, { id, text, kind }]
     this.#timers.set(id, setTimeout(() => this.dismiss(id), ms))
   }
 

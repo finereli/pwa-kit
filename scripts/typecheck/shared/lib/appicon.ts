@@ -1,4 +1,4 @@
-// pwa-kit: theme/lib/appicon.ts v3
+// pwa-kit: theme/lib/appicon.ts v4
 import { hexToHsl } from '$shared/lib/theme'
 
 // The app icon in the person's accent. Static files cover the default; once a

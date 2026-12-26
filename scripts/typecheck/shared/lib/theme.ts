@@ -1,4 +1,4 @@
-// pwa-kit: theme/lib/theme.ts v3
+// pwa-kit: theme/lib/theme.ts v4
 // Dark mode and accent-derived palettes for apps that let the user pick a
 // colour, or that ship a dark theme.
 //
